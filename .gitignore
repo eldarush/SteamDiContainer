@@ -1,0 +1,34 @@
+# .NET build artifacts
+bin/
+obj/
+
+# Rider project files
+*.DotSettings.user
+.idea/
+
+# VS Code settings
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test results
+TestResults/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Others
+*.tmp
+*.cache
+
+# Ignore sample/test files
+!test_sample.txt
+
