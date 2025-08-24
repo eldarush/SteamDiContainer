@@ -1,0 +1,829 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="4ade40be-9e00-4fd9-8374-4368204c6b5a" name="eldar@ELDAR-ASLANBEIL 2025-08-24 20:53:16" runUser="ELDAR-ASLANBEIL\eldar" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-08-24T20:53:16.8884227+03:00" queuing="2025-08-24T20:53:16.8884229+03:00" start="2025-08-24T20:53:16.3212382+03:00" finish="2025-08-24T20:53:17.2112344+03:00" />
+  <TestSettings name="default" id="87f6d29f-7ec6-421a-b178-6c31bfa8546a">
+    <Deployment runDeploymentRoot="eldar_ELDAR-ASLANBEIL_2025-08-24_20_53_16" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="f3c1f030-2a7a-4758-bda7-2ae989fe876e" testId="6e48cede-5224-bb49-1523-d5baedd7dec3" testName="Constructor_WithNullLogger_ShouldThrowArgumentNullException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001760" startTime="2025-08-24T20:53:16.8482893+03:00" endTime="2025-08-24T20:53:16.8484656+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f3c1f030-2a7a-4758-bda7-2ae989fe876e" />
+    <UnitTestResult executionId="5236a89e-75a5-47aa-9946-fd3a392b13b7" testId="b14e8a86-c09c-3880-007c-c7acb0f76d56" testName="ConsoleLogger_Singleton_ShouldReturnSameInstance" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000950" startTime="2025-08-24T20:53:16.8443627+03:00" endTime="2025-08-24T20:53:16.8444577+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5236a89e-75a5-47aa-9946-fd3a392b13b7" />
+    <UnitTestResult executionId="b482871e-8705-435d-bf56-23183f2119df" testId="a50985a5-413e-cf28-fe98-7f68cb2a43f8" testName="Singleton_Services_Should_Return_Same_Instance" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000860" startTime="2025-08-24T20:53:16.8375260+03:00" endTime="2025-08-24T20:53:16.8376117+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b482871e-8705-435d-bf56-23183f2119df" />
+    <UnitTestResult executionId="982c60a6-1e22-4551-a2f7-3d1946d48f08" testId="fba6d366-afa9-52eb-29c4-c6b35434c247" testName="Transient_Services_Should_Return_Different_Instances" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001240" startTime="2025-08-24T20:53:16.8376198+03:00" endTime="2025-08-24T20:53:16.8377433+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="982c60a6-1e22-4551-a2f7-3d1946d48f08" />
+    <UnitTestResult executionId="8ba704ff-fea2-400b-912a-06ba2a5bebd3" testId="387621bb-d536-3975-80f1-47c830f78f80" testName="Execute_ShouldNotThrowException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0005230" startTime="2025-08-24T20:53:16.8426585+03:00" endTime="2025-08-24T20:53:16.8431816+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8ba704ff-fea2-400b-912a-06ba2a5bebd3">
+      <Output>
+        <StdOut>[INFO] 20:53:16 - [Lazy Init] Creating HelloWorldTool...&#xD;
+[LOG] 20:53:16 - Executing HelloWorld tool...&#xD;
+&#xD;
+Hello, World!&#xD;
+&#xD;
+[LOG] 20:53:16 - HelloWorld tool execution completed.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="47c25c2f-03ee-47b3-a15b-bdfb9338f141" testId="c9a511e2-6227-a903-342b-20f3f7b42567" testName="Execute_WithKnownCity_ShouldNotThrowException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.1799420" startTime="2025-08-24T20:53:16.8504212+03:00" endTime="2025-08-24T20:53:17.0303624+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="47c25c2f-03ee-47b3-a15b-bdfb9338f141">
+      <Output>
+        <StdOut>[INFO] 20:53:16 - [Lazy Init] Creating WeatherTool...&#xD;
+[LOG] 20:53:16 - Executing Enhanced WeatherTool...&#xD;
+&#xD;
+=== Enhanced Weather Information Tool ===&#xD;
+Features:&#xD;
+• Real-time weather data from OpenWeatherMap API&#xD;
+• Automatic fallback to mock data if API unavailable&#xD;
+• Support for cities worldwide&#xD;
+&#xD;
+Enter city name (or 'exit' to quit): Fetching weather data...&#xD;
+[LOG] 20:53:16 - HTTP GET: http://api.openweathermap.org/data/2.5/weather?q=London&amp;appid=demo_key&amp;units=metric&#xD;
+[ERROR] 20:53:17 - HTTP error: Response status code does not indicate success: 401 (Unauthorized).&#xD;
+[WARN] 20:53:17 - API call failed: Response status code does not indicate success: 401 (Unauthorized).. Using mock data.&#xD;
+&#xD;
+=== WEATHER REPORT ===&#xD;
+\ud83d\udccd Location: London, GB&#xD;
+\ud83c\udf21️  Temperature: 10.0°C&#xD;
+☁️  Condition: Cloudy&#xD;
+\ud83d\udca7 Humidity: 56%&#xD;
+\ud83d\udca8 Wind Speed: 12.0 km/h&#xD;
+\ud83d\udcca Pressure: 1015 hPa&#xD;
+\ud83d\udd50 Updated: 20:53:17&#xD;
+\ud83d\udce1 Data Source: Mock Data&#xD;
+&#xD;
+[LOG] 20:53:17 - Weather displayed for London: 10°C, Cloudy&#xD;
+Check weather for another city? (y/n): [LOG] 20:53:17 - Enhanced WeatherTool execution completed.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="405f52d1-bd5c-49bb-8c6e-36ae5bc78671" testId="f8192eec-9680-f7e3-f554-0544f5cdd234" testName="FileStatsTool_Integration_WithRealFile" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0071110" startTime="2025-08-24T20:53:16.8055883+03:00" endTime="2025-08-24T20:53:16.8126992+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="405f52d1-bd5c-49bb-8c6e-36ae5bc78671">
+      <Output>
+        <StdOut>[INFO] 20:53:16 - [Lazy Init] Creating FileStatsTool...&#xD;
+[LOG] 20:53:16 - Executing FileStatsTool...&#xD;
+Enter file path: [LOG] 20:53:16 - Analyzing file: C:\Users\eldar\AppData\Local\Temp\tmpj0h3xu.tmp&#xD;
+&#xD;
+=== FILE STATISTICS ===&#xD;
+File: tmpj0h3xu.tmp&#xD;
+Full Path: C:\Users\eldar\AppData\Local\Temp\tmpj0h3xu.tmp&#xD;
+Size: 68 bytes&#xD;
+Lines: 3&#xD;
+Words: 14&#xD;
+Characters: 68&#xD;
+Characters (no spaces): 55&#xD;
+Average words per line: 4.67&#xD;
+Average characters per line: 22.67&#xD;
+&#xD;
+[LOG] 20:53:16 - File analysis completed - Lines: 3, Words: 14, Characters: 68&#xD;
+[LOG] 20:53:16 - FileStatsTool execution completed.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="c0c39f86-a5a9-4158-8d05-bbf624e43ffe" testId="73efbff8-90d5-e1d5-9632-7054b84597c2" testName="ComplexDependencyGraph_ShouldResolve" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0012460" startTime="2025-08-24T20:53:16.8031198+03:00" endTime="2025-08-24T20:53:16.8043652+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c0c39f86-a5a9-4158-8d05-bbf624e43ffe" />
+    <UnitTestResult executionId="df40e3a6-f3a5-40f3-867d-604de79d8aa1" testId="e94e5b9d-1305-7d79-0e0a-5ec3705ad02d" testName="Container_NullInputs_ShouldHandleGracefully" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0003350" startTime="2025-08-24T20:53:16.8334641+03:00" endTime="2025-08-24T20:53:16.8337992+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="df40e3a6-f3a5-40f3-867d-604de79d8aa1" />
+    <UnitTestResult executionId="e271fef3-a10c-4f8a-8e1d-1438b4cbd9a5" testId="c0a76a8d-586b-038e-0cf7-af78544bc42b" testName="Lazy_Services_ShouldDeferCreationProperly" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0008930" startTime="2025-08-24T20:53:16.8340918+03:00" endTime="2025-08-24T20:53:16.8349842+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e271fef3-a10c-4f8a-8e1d-1438b4cbd9a5" />
+    <UnitTestResult executionId="3f553d8d-dd94-4a00-9eb9-e9d179f60b02" testId="7f5c723f-3f98-e4ae-a5ed-3e1370ad5041" testName="Constructor_WithNullWeatherService_ShouldThrowArgumentNullException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001740" startTime="2025-08-24T20:53:16.8494640+03:00" endTime="2025-08-24T20:53:16.8496382+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3f553d8d-dd94-4a00-9eb9-e9d179f60b02" />
+    <UnitTestResult executionId="6d11909c-b539-4f9a-b39c-5d62e29e1bc5" testId="9388de51-64d1-05d7-69ad-7b7a19019498" testName="Name_ShouldReturnCorrectValue" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0003400" startTime="2025-08-24T20:53:17.1529357+03:00" endTime="2025-08-24T20:53:17.1532755+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6d11909c-b539-4f9a-b39c-5d62e29e1bc5" />
+    <UnitTestResult executionId="bde22d91-9af6-4fe0-9898-26d7a43b4071" testId="465ae658-3d1c-4106-b1e8-4ffb7fa3fb3b" testName="Factory_Registration_Should_Work" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0005760" startTime="2025-08-24T20:53:16.8356769+03:00" endTime="2025-08-24T20:53:16.8362525+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bde22d91-9af6-4fe0-9898-26d7a43b4071" />
+    <UnitTestResult executionId="600f15f1-8168-493a-8a55-8b60bc25d7ca" testId="e5e11437-16ab-7d6a-47c0-cca01dd9d842" testName="Tool_ShouldImplementIToolInterface" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000860" startTime="2025-08-24T20:53:16.8478306+03:00" endTime="2025-08-24T20:53:16.8479161+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="600f15f1-8168-493a-8a55-8b60bc25d7ca" />
+    <UnitTestResult executionId="39c1008e-93bc-4bf6-9dee-d9ed261f12a2" testId="9af409d7-6adf-f7a5-32ca-932a0ba1763c" testName="Tool_ShouldBeResolvableFromContainer" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001490" startTime="2025-08-24T20:53:16.8476709+03:00" endTime="2025-08-24T20:53:16.8478193+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="39c1008e-93bc-4bf6-9dee-d9ed261f12a2" />
+    <UnitTestResult executionId="c636f546-ddc4-45d4-bec3-1c2f9b6b8dc7" testId="fe72e0bd-50fc-1660-493a-2e8013a4fcae" testName="Container_ConcurrentAccess_ShouldBeThreadSafe" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0055100" startTime="2025-08-24T20:53:16.8184162+03:00" endTime="2025-08-24T20:53:16.8239254+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c636f546-ddc4-45d4-bec3-1c2f9b6b8dc7" />
+    <UnitTestResult executionId="26ed375d-63a3-4de3-9443-bb3dd8c1d682" testId="047f6526-2657-e479-49ac-bff907046962" testName="LazyInitialization_ShouldWorkForAllTools" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0012020" startTime="2025-08-24T20:53:16.8127555+03:00" endTime="2025-08-24T20:53:16.8139577+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="26ed375d-63a3-4de3-9443-bb3dd8c1d682" />
+    <UnitTestResult executionId="8f52bc64-2728-4945-9ad4-1ee46b3237d1" testId="2713fc11-0d9b-d7bd-7f43-4261eacdc74c" testName="Constructor_WithNullLogger_ShouldThrowArgumentNullException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0002180" startTime="2025-08-24T20:53:16.8492375+03:00" endTime="2025-08-24T20:53:16.8494557+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8f52bc64-2728-4945-9ad4-1ee46b3237d1" />
+    <UnitTestResult executionId="049c60c3-bd21-433e-b4e0-8415aa6e4fbb" testId="20722e0b-c74f-6627-a339-ce4d9d52c450" testName="Execute_WithValidInput_ShouldNotThrowException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0023850" startTime="2025-08-24T20:53:16.8452061+03:00" endTime="2025-08-24T20:53:16.8475911+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="049c60c3-bd21-433e-b4e0-8415aa6e4fbb">
+      <Output>
+        <StdOut>[INFO] 20:53:16 - [Lazy Init] Creating MathTool...&#xD;
+[LOG] 20:53:16 - Executing Enhanced MathTool...&#xD;
+&#xD;
+=== Enhanced Mathematical Calculator ===&#xD;
+Features:&#xD;
+1. Expression Mode - Evaluate complex mathematical expressions&#xD;
+2. Basic Mode - Simple two-number operations&#xD;
+Examples:&#xD;
+  Expression: '2 + 3 * 4', 'sqrt(16)', 'sin(3.14159/2)'&#xD;
+  Basic: Two numbers with operation (+, -, *, /, ^, %)&#xD;
+&#xD;
+Select calculation mode:&#xD;
+1. Expression Mode (e.g., '2 + 3 * sqrt(16)')&#xD;
+2. Basic Mode (two numbers + operation)&#xD;
+0. Exit&#xD;
+Choice (1/2/0): &#xD;
+--- Basic Mode ---&#xD;
+Enter first number: [LOG] 20:53:16 - Successfully parsed '5' as 5 using current culture&#xD;
+Enter second number: [LOG] 20:53:16 - Successfully parsed '3' as 3 using current culture&#xD;
+Operation (+, -, *, /, ^, %): [LOG] 20:53:16 - Calculating: 5 + 3&#xD;
+[LOG] 20:53:16 - Result: 5 + 3 = 8&#xD;
+&#xD;
+Result: 5 + 3 = 8&#xD;
+&#xD;
+Perform another calculation? (y/n): [LOG] 20:53:16 - Enhanced MathTool execution completed.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="bc2365fa-95a2-4444-a075-e99300ea342f" testId="a297fc5a-0aa3-b966-0800-352ce66431e9" testName="Tool_ShouldBeResolvableFromContainer" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0006660" startTime="2025-08-24T20:53:17.1533073+03:00" endTime="2025-08-24T20:53:17.1539735+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bc2365fa-95a2-4444-a075-e99300ea342f" />
+    <UnitTestResult executionId="952234de-82c9-4fdc-abfd-8f6035e5051b" testId="84993ff6-9782-5f27-3300-dda49a1d1ea0" testName="ConsoleLogger_Transient_ShouldReturnDifferentInstances" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001000" startTime="2025-08-24T20:53:16.8444655+03:00" endTime="2025-08-24T20:53:16.8445652+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="952234de-82c9-4fdc-abfd-8f6035e5051b" />
+    <UnitTestResult executionId="98513b61-9707-4f31-ab62-fc38a8d84a2f" testId="69b6ec85-12a5-84a4-7dfd-f2a930ce4ffc" testName="Tool_ShouldImplementIToolInterface" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001610" startTime="2025-08-24T20:53:16.8419786+03:00" endTime="2025-08-24T20:53:16.8421392+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="98513b61-9707-4f31-ab62-fc38a8d84a2f" />
+    <UnitTestResult executionId="2da0cbda-f82e-4f97-8b57-dd17505875d2" testId="31725d81-2999-e488-49e5-284a640ef6fd" testName="Container_DeepDependencyChain_ShouldResolve" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0004490" startTime="2025-08-24T20:53:16.8239421+03:00" endTime="2025-08-24T20:53:16.8243912+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2da0cbda-f82e-4f97-8b57-dd17505875d2" />
+    <UnitTestResult executionId="c2f83541-5b2a-444c-9334-f11d15886ea2" testId="321a8e6f-e28a-5caf-a883-d7f0f20c65be" testName="ServiceLifetimes_ShouldBehaveProperly" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0002050" startTime="2025-08-24T20:53:16.8139734+03:00" endTime="2025-08-24T20:53:16.8141785+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c2f83541-5b2a-444c-9334-f11d15886ea2" />
+    <UnitTestResult executionId="0617ca88-3ec0-433b-8911-c6455777d9a2" testId="753fc9ec-ffb2-4b3e-ff75-e970637610e9" testName="Container_LargeNumberOfServices_ShouldHandleEfficiently" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0052670" startTime="2025-08-24T20:53:16.8280389+03:00" endTime="2025-08-24T20:53:16.8333053+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0617ca88-3ec0-433b-8911-c6455777d9a2">
+      <Output>
+        <ErrorInfo>
+          <Message>System.Reflection.AmbiguousMatchException : Ambiguous match found for 'SteamDiContainer.DependencyInjection.Container SteamDiContainer.DependencyInjection.IContainer Register[TInterface,TImplementation](SteamDiContainer.DependencyInjection.ServiceLifetime)'.</Message>
+          <StackTrace>   at System.DefaultBinder.SelectMethod(BindingFlags bindingAttr, MethodBase[] match, Type[] types, ParameterModifier[] modifiers)&#xD;
+   at System.RuntimeType.GetMethodImplCommon(String name, Int32 genericParameterCount, BindingFlags bindingAttr, Binder binder, CallingConventions callConv, Type[] types, ParameterModifier[] modifiers)&#xD;
+   at System.Type.GetMethod(String name, BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers)&#xD;
+   at System.Type.GetMethod(String name, Type[] types)&#xD;
+   at SteamDiContainer.Tests.Performance.PerformanceAndEdgeCaseTests.Container_LargeNumberOfServices_ShouldHandleEfficiently() in C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\Performance\PerformanceAndEdgeCaseTests.cs:line 137&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="3758a8ca-182d-4624-a94d-4504a4e10493" testId="cb0e9ca5-b1e2-164a-8b42-43e0e4c2b215" testName="Lazy_Resolution_Should_Work" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001880" startTime="2025-08-24T20:53:16.8366240+03:00" endTime="2025-08-24T20:53:16.8368120+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3758a8ca-182d-4624-a94d-4504a4e10493" />
+    <UnitTestResult executionId="350a8bed-37a4-4401-8eba-4e3926e26b4b" testId="09c42d40-c725-6967-291d-df041f49cf78" testName="Tool_ShouldInjectAllDependencies" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000749" startTime="2025-08-24T20:53:16.8479242+03:00" endTime="2025-08-24T20:53:16.8479995+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="350a8bed-37a4-4401-8eba-4e3926e26b4b" />
+    <UnitTestResult executionId="74d1b35a-95db-4172-a0c7-66f9602f7f9c" testId="5090f867-dcbb-b105-b246-7024b0519b13" testName="Execute_WithExitInput_ShouldNotThrowException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0006430" startTime="2025-08-24T20:53:16.8497681+03:00" endTime="2025-08-24T20:53:16.8504113+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="74d1b35a-95db-4172-a0c7-66f9602f7f9c">
+      <Output>
+        <StdOut>[INFO] 20:53:16 - [Lazy Init] Creating WeatherTool...&#xD;
+[LOG] 20:53:16 - Executing Enhanced WeatherTool...&#xD;
+&#xD;
+=== Enhanced Weather Information Tool ===&#xD;
+Features:&#xD;
+• Real-time weather data from OpenWeatherMap API&#xD;
+• Automatic fallback to mock data if API unavailable&#xD;
+• Support for cities worldwide&#xD;
+&#xD;
+Enter city name (or 'exit' to quit): [LOG] 20:53:16 - Enhanced WeatherTool execution completed.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="2b94b16a-b108-4ff4-9a93-7dfa4ccf2da7" testId="0c0f880d-29b9-67d5-8279-9357fbb071ac" testName="Circular_Dependency_Should_Throw_Exception" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0002599" startTime="2025-08-24T20:53:16.8350813+03:00" endTime="2025-08-24T20:53:16.8353411+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2b94b16a-b108-4ff4-9a93-7dfa4ccf2da7" />
+    <UnitTestResult executionId="67dddad5-0b3f-4bcd-898b-0a15b4aa0db0" testId="fe2ae131-3274-fe05-5a89-a848e236ac56" testName="Constructor_WithNullLogger_ShouldThrowArgumentNullException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0002590" startTime="2025-08-24T20:53:16.8380894+03:00" endTime="2025-08-24T20:53:16.8383487+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="67dddad5-0b3f-4bcd-898b-0a15b4aa0db0" />
+    <UnitTestResult executionId="4df316c9-7561-45eb-846f-b8eabba711db" testId="308da967-d776-9a6f-761d-402178e17940" testName="Execute_WithUnknownCity_ShouldNotThrowException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.1224790" startTime="2025-08-24T20:53:17.0303980+03:00" endTime="2025-08-24T20:53:17.1528767+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4df316c9-7561-45eb-846f-b8eabba711db">
+      <Output>
+        <StdOut>[INFO] 20:53:17 - [Lazy Init] Creating WeatherTool...&#xD;
+[LOG] 20:53:17 - Executing Enhanced WeatherTool...&#xD;
+&#xD;
+=== Enhanced Weather Information Tool ===&#xD;
+Features:&#xD;
+• Real-time weather data from OpenWeatherMap API&#xD;
+• Automatic fallback to mock data if API unavailable&#xD;
+• Support for cities worldwide&#xD;
+&#xD;
+Enter city name (or 'exit' to quit): Fetching weather data...&#xD;
+[LOG] 20:53:17 - HTTP GET: http://api.openweathermap.org/data/2.5/weather?q=UnknownCityName&amp;appid=demo_key&amp;units=metric&#xD;
+[ERROR] 20:53:17 - HTTP error: Response status code does not indicate success: 401 (Unauthorized).&#xD;
+[WARN] 20:53:17 - API call failed: Response status code does not indicate success: 401 (Unauthorized).. Using mock data.&#xD;
+&#xD;
+=== WEATHER REPORT ===&#xD;
+\ud83d\udccd Location: UnknownCityName, Unknown&#xD;
+\ud83c\udf21️  Temperature: 20.0°C&#xD;
+☁️  Condition: Sunny&#xD;
+\ud83d\udca7 Humidity: 36%&#xD;
+\ud83d\udca8 Wind Speed: 23.0 km/h&#xD;
+\ud83d\udcca Pressure: 980 hPa&#xD;
+\ud83d\udd50 Updated: 20:53:17&#xD;
+\ud83d\udce1 Data Source: Mock Data&#xD;
+&#xD;
+[LOG] 20:53:17 - Weather displayed for UnknownCityName: 20°C, Sunny&#xD;
+Check weather for another city? (y/n): [LOG] 20:53:17 - Enhanced WeatherTool execution completed.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="2c3beaf1-45e7-4161-9852-306bf0cdedc2" testId="71cc958b-3d41-59b8-833b-0071310dceef" testName="Constructor_Injection_Should_Work" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001670" startTime="2025-08-24T20:53:16.8355013+03:00" endTime="2025-08-24T20:53:16.8356684+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2c3beaf1-45e7-4161-9852-306bf0cdedc2" />
+    <UnitTestResult executionId="0dfe6192-0de2-4cd3-bec6-38eb72e3b0b3" testId="8829975f-ac9d-432f-5eaf-9d00396aa0dd" testName="ConsoleLogger_ShouldBeResolvableFromContainer" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000930" startTime="2025-08-24T20:53:16.8441582+03:00" endTime="2025-08-24T20:53:16.8442509+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0dfe6192-0de2-4cd3-bec6-38eb72e3b0b3" />
+    <UnitTestResult executionId="c3874d25-7d94-49e6-949e-e2b70f614abf" testId="7b56b9a2-3d18-a4ed-3196-8e31a5d96fe9" testName="ToolRunner_ShouldUseProvidedLogger" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000760" startTime="2025-08-24T20:53:16.8490800+03:00" endTime="2025-08-24T20:53:16.8491555+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c3874d25-7d94-49e6-949e-e2b70f614abf">
+      <Output>
+        <StdOut>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="83e42704-2b6c-4b6f-91db-9f2acf82f2e6" testId="4464e651-0fd2-f7d6-c8a0-2217bf1b0f68" testName="Name_ShouldReturnCorrectValue" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001660" startTime="2025-08-24T20:53:16.8416864+03:00" endTime="2025-08-24T20:53:16.8418521+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="83e42704-2b6c-4b6f-91db-9f2acf82f2e6" />
+    <UnitTestResult executionId="d48b0a2a-282f-4a70-87a5-4289100ab5a4" testId="f1d823e7-8209-7854-b04d-a7af1fdf7d59" testName="ConsoleLogger_ShouldImplementILogger" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000960" startTime="2025-08-24T20:53:16.8442590+03:00" endTime="2025-08-24T20:53:16.8443548+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d48b0a2a-282f-4a70-87a5-4289100ab5a4" />
+    <UnitTestResult executionId="69e0bfc1-869f-4065-b742-99d4d5e6589e" testId="1153e6be-edb6-4937-5517-c1c3014cee6d" testName="CompleteSystem_ShouldWorkEndToEnd" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0251380" startTime="2025-08-24T20:53:16.7767997+03:00" endTime="2025-08-24T20:53:16.8018724+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="69e0bfc1-869f-4065-b742-99d4d5e6589e">
+      <Output>
+        <StdOut>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="ef62bcbd-13e8-4af0-965b-66a885e49ed6" testId="5f8afd73-8e17-e8fb-6420-6d0a1f7226bf" testName="Tool_ShouldImplementIToolInterface" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0003790" startTime="2025-08-24T20:53:17.1540076+03:00" endTime="2025-08-24T20:53:17.1543859+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ef62bcbd-13e8-4af0-965b-66a885e49ed6" />
+    <UnitTestResult executionId="8b91eb1e-7a77-415b-9854-cf3ea91eee82" testId="32de6a84-f5d8-ef73-b6e4-ddddf274f7ac" testName="Tool_ShouldBeResolvableFromContainer" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001080" startTime="2025-08-24T20:53:16.8418626+03:00" endTime="2025-08-24T20:53:16.8419706+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8b91eb1e-7a77-415b-9854-cf3ea91eee82" />
+    <UnitTestResult executionId="27ace872-f1a1-47a6-b2a9-874c18dd6c98" testId="d09c20fc-1165-cc0a-707e-8774688adde8" testName="Execute_WithNonexistentFile_ShouldNotThrowException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0007120" startTime="2025-08-24T20:53:16.8384497+03:00" endTime="2025-08-24T20:53:16.8391611+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="27ace872-f1a1-47a6-b2a9-874c18dd6c98">
+      <Output>
+        <StdOut>[INFO] 20:53:16 - [Lazy Init] Creating FileStatsTool...&#xD;
+[LOG] 20:53:16 - Executing FileStatsTool...&#xD;
+Enter file path: [ERROR] 20:53:16 - File not found: nonexistent_file.txt&#xD;
+File not found: nonexistent_file.txt</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0bc0980f-d485-4130-923f-74928970f3db" testId="9c7f6d2a-91f2-0bd1-7885-307ff60da6ed" testName="GetToolInformation_ShouldReturnCorrectToolNames" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0002570" startTime="2025-08-24T20:53:16.8488145+03:00" endTime="2025-08-24T20:53:16.8490715+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0bc0980f-d485-4130-923f-74928970f3db">
+      <Output>
+        <StdOut>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a8b203e8-7652-4b59-84fd-862d361b231d" testId="a96a7a24-e030-a271-c2cd-447ab3646c54" testName="Constructor_WithNullExpressionEvaluator_ShouldThrowArgumentNullException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0002200" startTime="2025-08-24T20:53:16.8446393+03:00" endTime="2025-08-24T20:53:16.8448594+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a8b203e8-7652-4b59-84fd-862d361b231d" />
+    <UnitTestResult executionId="f99fc456-b060-44eb-a077-6f01dc5c646b" testId="85d758d0-250d-7f73-d9f5-ef634ecb0856" testName="Register_And_Resolve_Service_Should_Work" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001050" startTime="2025-08-24T20:53:16.8374131+03:00" endTime="2025-08-24T20:53:16.8375175+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f99fc456-b060-44eb-a077-6f01dc5c646b" />
+    <UnitTestResult executionId="1b302220-9400-4aff-8bed-130203422a16" testId="c0ba638d-74f3-d041-6ba8-eb381a5e5279" testName="Constructor_WithValidDependencies_ShouldCreateInstance" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001140" startTime="2025-08-24T20:53:16.8496465+03:00" endTime="2025-08-24T20:53:16.8497602+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1b302220-9400-4aff-8bed-130203422a16" />
+    <UnitTestResult executionId="d477a7e7-9a94-44c3-b751-b55bdf8f4f69" testId="a82cacbc-4c4f-1e07-fc88-5752b32a828d" testName="Constructor_WithValidContainerAndLogger_ShouldCreateInstance" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0002250" startTime="2025-08-24T20:53:16.8484750+03:00" endTime="2025-08-24T20:53:16.8486999+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d477a7e7-9a94-44c3-b751-b55bdf8f4f69">
+      <Output>
+        <StdOut>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="bdea36cc-ca84-4e8f-9958-3c8538eb0b7c" testId="4a54669f-1f40-ecd4-3f33-a1914893b9b2" testName="Container_UnregisteredService_ShouldProvideHelpfulError" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0002740" startTime="2025-08-24T20:53:16.8338090+03:00" endTime="2025-08-24T20:53:16.8340826+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bdea36cc-ca84-4e8f-9958-3c8538eb0b7c" />
+    <UnitTestResult executionId="f33ec75d-5de6-4c6e-a7bb-1fd68c385a59" testId="28d28df7-7b6a-44a5-5736-2b70eda3267c" testName="Tool_ShouldBeResolvableFromContainer" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000960" startTime="2025-08-24T20:53:16.8433025+03:00" endTime="2025-08-24T20:53:16.8433986+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f33ec75d-5de6-4c6e-a7bb-1fd68c385a59" />
+    <UnitTestResult executionId="eb7c193a-5794-4e48-9466-8f744d345567" testId="159b5eae-9c08-6a46-a63a-4a4348cb99a9" testName="Execute_WithValidTestFile_ShouldNotThrowException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0024790" startTime="2025-08-24T20:53:16.8391741+03:00" endTime="2025-08-24T20:53:16.8416525+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eb7c193a-5794-4e48-9466-8f744d345567">
+      <Output>
+        <StdOut>[INFO] 20:53:16 - [Lazy Init] Creating FileStatsTool...&#xD;
+[LOG] 20:53:16 - Executing FileStatsTool...&#xD;
+Enter file path: [LOG] 20:53:16 - Analyzing file: C:\Users\eldar\AppData\Local\Temp\tmpl2l3p4.tmp&#xD;
+&#xD;
+=== FILE STATISTICS ===&#xD;
+File: tmpl2l3p4.tmp&#xD;
+Full Path: C:\Users\eldar\AppData\Local\Temp\tmpl2l3p4.tmp&#xD;
+Size: 65 bytes&#xD;
+Lines: 3&#xD;
+Words: 12&#xD;
+Characters: 65&#xD;
+Characters (no spaces): 54&#xD;
+Average words per line: 4.00&#xD;
+Average characters per line: 21.67&#xD;
+&#xD;
+[LOG] 20:53:16 - File analysis completed - Lines: 3, Words: 12, Characters: 65&#xD;
+[LOG] 20:53:16 - FileStatsTool execution completed.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="7bd3df8f-c559-4ce0-bc8e-78b0b6e1b614" testId="0a38bdaa-fb65-187d-dacd-58ee03d89712" testName="Unregistered_Service_Should_Throw_Exception" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0002100" startTime="2025-08-24T20:53:16.8377516+03:00" endTime="2025-08-24T20:53:16.8379616+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7bd3df8f-c559-4ce0-bc8e-78b0b6e1b614" />
+    <UnitTestResult executionId="12c82a7c-0a8f-4b41-a91e-1f5040aaca07" testId="54a6e106-a964-7cd7-323c-b80d09b762d7" testName="Constructor_WithValidDependencies_ShouldCreateInstance" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001160" startTime="2025-08-24T20:53:16.8450822+03:00" endTime="2025-08-24T20:53:16.8451980+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="12c82a7c-0a8f-4b41-a91e-1f5040aaca07" />
+    <UnitTestResult executionId="fbeeb3aa-55aa-4305-996b-d1a95a440a31" testId="98599df8-0b20-5eaf-e9f5-d3bed686b92f" testName="Multiple_Constructors_Should_Pick_Greedy_Constructor" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0002090" startTime="2025-08-24T20:53:16.8368208+03:00" endTime="2025-08-24T20:53:16.8370293+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fbeeb3aa-55aa-4305-996b-d1a95a440a31" />
+    <UnitTestResult executionId="9e8e3fba-e4c4-4641-8eef-38b4a58b7ede" testId="a5e3195c-c193-01ec-1d7c-c0b0d56b5549" testName="Container_FactoryThrowsException_ShouldPropagateCorrectly" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0007970" startTime="2025-08-24T20:53:16.8244007+03:00" endTime="2025-08-24T20:53:16.8251980+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9e8e3fba-e4c4-4641-8eef-38b4a58b7ede" />
+    <UnitTestResult executionId="77146374-f548-4d17-80be-d3ae94ce8716" testId="261478cf-743b-78dd-4c0e-47d088c0a623" testName="Constructor_WithValidLogger_ShouldCreateInstance" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000830" startTime="2025-08-24T20:53:16.8383581+03:00" endTime="2025-08-24T20:53:16.8384409+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="77146374-f548-4d17-80be-d3ae94ce8716" />
+    <UnitTestResult executionId="467d71d7-a2cc-4280-a4df-b4df59f4d316" testId="a35df09c-8d1a-be36-f194-33cd53b84817" testName="ToolRunner_ShouldManageAllToolsCorrectly" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0008100" startTime="2025-08-24T20:53:16.8141874+03:00" endTime="2025-08-24T20:53:16.8149968+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="467d71d7-a2cc-4280-a4df-b4df59f4d316">
+      <Output>
+        <StdOut>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a89e6501-2dc0-4648-a01e-729709ae1eaa" testId="a2002cb3-2a53-6cbb-5e7d-558674f922a4" testName="Tool_ShouldImplementIToolInterface" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001120" startTime="2025-08-24T20:53:16.8434064+03:00" endTime="2025-08-24T20:53:16.8435184+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a89e6501-2dc0-4648-a01e-729709ae1eaa" />
+    <UnitTestResult executionId="29346ddc-42bc-440a-8299-cce4fa23b08f" testId="215b74d7-92ca-92d5-6f1d-93afb19083bc" testName="Name_ShouldReturnCorrectValue" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001030" startTime="2025-08-24T20:53:16.8431918+03:00" endTime="2025-08-24T20:53:16.8432947+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="29346ddc-42bc-440a-8299-cce4fa23b08f" />
+    <UnitTestResult executionId="d4f15dbc-a6a0-4e7e-ab2f-2864bafa2e39" testId="4e4d7b02-b546-241a-cdee-8c5475d5976e" testName="GetToolCount_ShouldReturnCorrectNumberOfTools" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000960" startTime="2025-08-24T20:53:16.8487103+03:00" endTime="2025-08-24T20:53:16.8488065+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d4f15dbc-a6a0-4e7e-ab2f-2864bafa2e39">
+      <Output>
+        <StdOut>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="c9f884e2-c978-4e78-b5b2-1c32b10d03ba" testId="7b7dc712-8e44-870a-ada4-37499c8b9779" testName="Constructor_WithValidLogger_ShouldCreateInstance" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000960" startTime="2025-08-24T20:53:16.8425417+03:00" endTime="2025-08-24T20:53:16.8426378+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c9f884e2-c978-4e78-b5b2-1c32b10d03ba" />
+    <UnitTestResult executionId="6bc991ca-e23e-4ec3-ae26-7f8f1dca362d" testId="57778727-c7b0-4b8f-a421-5cd65f25fc5d" testName="DependencyInjection_ShouldWorkAcrossAllComponents" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0011910" startTime="2025-08-24T20:53:16.8043867+03:00" endTime="2025-08-24T20:53:16.8055773+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6bc991ca-e23e-4ec3-ae26-7f8f1dca362d" />
+    <UnitTestResult executionId="4e201f67-b91f-40d3-8e0d-9f3b9ff974a2" testId="042e28df-8a64-66fb-4af5-b220d00f91f7" testName="Nested_Dependencies_Should_Resolve" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0003579" startTime="2025-08-24T20:53:16.8370381+03:00" endTime="2025-08-24T20:53:16.8373960+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4e201f67-b91f-40d3-8e0d-9f3b9ff974a2" />
+    <UnitTestResult executionId="eecbcd89-3a0e-4eb7-b23c-d8602bbd2134" testId="8db332c0-8745-9fd9-2a6c-53f90bf9634b" testName="Container_CircularDependency_ShouldThrowMeaningfulException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0016480" startTime="2025-08-24T20:53:16.8167567+03:00" endTime="2025-08-24T20:53:16.8184048+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eecbcd89-3a0e-4eb7-b23c-d8602bbd2134" />
+    <UnitTestResult executionId="a81fdb47-3574-4bcc-b535-918707c6122e" testId="5c7a35d3-f52b-53a3-d2f0-4beee7aecb1b" testName="IsRegistered_Should_Return_Correct_Result" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0003379" startTime="2025-08-24T20:53:16.8362754+03:00" endTime="2025-08-24T20:53:16.8366129+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a81fdb47-3574-4bcc-b535-918707c6122e" />
+    <UnitTestResult executionId="cd7829e0-242b-4a79-8c9f-56360b9f38ba" testId="a37fd5c6-a973-e154-2910-c96d49764da2" testName="Constructor_WithNullLogger_ShouldThrowArgumentNullException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0002060" startTime="2025-08-24T20:53:16.8448678+03:00" endTime="2025-08-24T20:53:16.8450740+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cd7829e0-242b-4a79-8c9f-56360b9f38ba" />
+    <UnitTestResult executionId="3d524ca7-7c82-4e46-8fb9-2447bc32a08b" testId="6faf74eb-a546-88de-c7dd-200c2d65c6a3" testName="Concrete_Type_Registration_Should_Work" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001420" startTime="2025-08-24T20:53:16.8353502+03:00" endTime="2025-08-24T20:53:16.8354919+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3d524ca7-7c82-4e46-8fb9-2447bc32a08b" />
+    <UnitTestResult executionId="afd4e472-7b70-48f7-9730-afda335fc9d9" testId="5153c7e9-6687-9729-8280-90dacd535bea" testName="Constructor_WithNullContainer_ShouldThrowArgumentNullException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0001960" startTime="2025-08-24T20:53:16.8480853+03:00" endTime="2025-08-24T20:53:16.8482808+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="afd4e472-7b70-48f7-9730-afda335fc9d9" />
+    <UnitTestResult executionId="6a31c245-952c-47a0-a129-c59b434afdf2" testId="1f9ac0d1-44cd-370b-15d9-2c7e745ad956" testName="ConsoleLogger_LogMethods_ShouldNotThrowExceptions" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0005490" startTime="2025-08-24T20:53:16.8436008+03:00" endTime="2025-08-24T20:53:16.8441493+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6a31c245-952c-47a0-a129-c59b434afdf2">
+      <Output>
+        <StdOut>[LOG] 20:53:16 - Test log message&#xD;
+[INFO] 20:53:16 - Test info message&#xD;
+[ERROR] 20:53:16 - Test error message&#xD;
+[WARN] 20:53:16 - Test warning message</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="c51b1002-9f96-402f-86bc-20cda29b12fe" testId="a1e8a449-28b2-fee1-ca8c-590cac1cd323" testName="Container_HighVolumeResolution_ShouldPerformWell" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0028170" startTime="2025-08-24T20:53:16.8252082+03:00" endTime="2025-08-24T20:53:16.8280255+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c51b1002-9f96-402f-86bc-20cda29b12fe" />
+    <UnitTestResult executionId="a0bb7d4a-1114-44de-b20f-4afffe18c88e" testId="037fb4c3-a8ea-ee08-3e77-392ce7ffc788" testName="Constructor_WithNullLogger_ShouldThrowArgumentNullException" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0003030" startTime="2025-08-24T20:53:16.8422298+03:00" endTime="2025-08-24T20:53:16.8425328+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a0bb7d4a-1114-44de-b20f-4afffe18c88e" />
+    <UnitTestResult executionId="611241fd-fece-4e4e-b8e3-5395a4bf370e" testId="9b2dcc3e-8ac5-4662-4e66-3d7ebe895320" testName="Name_ShouldReturnCorrectValue" computerName="ELDAR-ASLANBEIL" duration="00:00:00.0000610" startTime="2025-08-24T20:53:16.8476029+03:00" endTime="2025-08-24T20:53:16.8476637+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="611241fd-fece-4e4e-b8e3-5395a4bf370e" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Container_CircularDependency_ShouldThrowMeaningfulException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="8db332c0-8745-9fd9-2a6c-53f90bf9634b">
+      <Execution id="eecbcd89-3a0e-4eb7-b23c-d8602bbd2134" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Performance.PerformanceAndEdgeCaseTests" name="Container_CircularDependency_ShouldThrowMeaningfulException" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithNullContainer_ShouldThrowArgumentNullException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="5153c7e9-6687-9729-8280-90dacd535bea">
+      <Execution id="afd4e472-7b70-48f7-9730-afda335fc9d9" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ToolRunnerTests" name="Constructor_WithNullContainer_ShouldThrowArgumentNullException" />
+    </UnitTest>
+    <UnitTest name="Execute_WithUnknownCity_ShouldNotThrowException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="308da967-d776-9a6f-761d-402178e17940">
+      <Execution id="4df316c9-7561-45eb-846f-b8eabba711db" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.WeatherToolTests" name="Execute_WithUnknownCity_ShouldNotThrowException" />
+    </UnitTest>
+    <UnitTest name="Container_LargeNumberOfServices_ShouldHandleEfficiently" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="753fc9ec-ffb2-4b3e-ff75-e970637610e9">
+      <Execution id="0617ca88-3ec0-433b-8911-c6455777d9a2" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Performance.PerformanceAndEdgeCaseTests" name="Container_LargeNumberOfServices_ShouldHandleEfficiently" />
+    </UnitTest>
+    <UnitTest name="ToolRunner_ShouldUseProvidedLogger" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="7b56b9a2-3d18-a4ed-3196-8e31a5d96fe9">
+      <Execution id="c3874d25-7d94-49e6-949e-e2b70f614abf" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ToolRunnerTests" name="ToolRunner_ShouldUseProvidedLogger" />
+    </UnitTest>
+    <UnitTest name="Name_ShouldReturnCorrectValue" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="4464e651-0fd2-f7d6-c8a0-2217bf1b0f68">
+      <Execution id="83e42704-2b6c-4b6f-91db-9f2acf82f2e6" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.FileStatsToolTests" name="Name_ShouldReturnCorrectValue" />
+    </UnitTest>
+    <UnitTest name="Container_ConcurrentAccess_ShouldBeThreadSafe" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="fe72e0bd-50fc-1660-493a-2e8013a4fcae">
+      <Execution id="c636f546-ddc4-45d4-bec3-1c2f9b6b8dc7" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Performance.PerformanceAndEdgeCaseTests" name="Container_ConcurrentAccess_ShouldBeThreadSafe" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithNullWeatherService_ShouldThrowArgumentNullException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="7f5c723f-3f98-e4ae-a5ed-3e1370ad5041">
+      <Execution id="3f553d8d-dd94-4a00-9eb9-e9d179f60b02" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.WeatherToolTests" name="Constructor_WithNullWeatherService_ShouldThrowArgumentNullException" />
+    </UnitTest>
+    <UnitTest name="ConsoleLogger_ShouldBeResolvableFromContainer" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="8829975f-ac9d-432f-5eaf-9d00396aa0dd">
+      <Execution id="0dfe6192-0de2-4cd3-bec6-38eb72e3b0b3" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.LoggerServiceTests" name="ConsoleLogger_ShouldBeResolvableFromContainer" />
+    </UnitTest>
+    <UnitTest name="Name_ShouldReturnCorrectValue" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="215b74d7-92ca-92d5-6f1d-93afb19083bc">
+      <Execution id="29346ddc-42bc-440a-8299-cce4fa23b08f" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.HelloWorldToolTests" name="Name_ShouldReturnCorrectValue" />
+    </UnitTest>
+    <UnitTest name="Tool_ShouldInjectAllDependencies" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="09c42d40-c725-6967-291d-df041f49cf78">
+      <Execution id="350a8bed-37a4-4401-8eba-4e3926e26b4b" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.MathToolTests" name="Tool_ShouldInjectAllDependencies" />
+    </UnitTest>
+    <UnitTest name="GetToolCount_ShouldReturnCorrectNumberOfTools" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="4e4d7b02-b546-241a-cdee-8c5475d5976e">
+      <Execution id="d4f15dbc-a6a0-4e7e-ab2f-2864bafa2e39" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ToolRunnerTests" name="GetToolCount_ShouldReturnCorrectNumberOfTools" />
+    </UnitTest>
+    <UnitTest name="ToolRunner_ShouldManageAllToolsCorrectly" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="a35df09c-8d1a-be36-f194-33cd53b84817">
+      <Execution id="467d71d7-a2cc-4280-a4df-b4df59f4d316" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Integration.SystemIntegrationTests" name="ToolRunner_ShouldManageAllToolsCorrectly" />
+    </UnitTest>
+    <UnitTest name="Container_DeepDependencyChain_ShouldResolve" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="31725d81-2999-e488-49e5-284a640ef6fd">
+      <Execution id="2da0cbda-f82e-4f97-8b57-dd17505875d2" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Performance.PerformanceAndEdgeCaseTests" name="Container_DeepDependencyChain_ShouldResolve" />
+    </UnitTest>
+    <UnitTest name="IsRegistered_Should_Return_Correct_Result" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="5c7a35d3-f52b-53a3-d2f0-4beee7aecb1b">
+      <Execution id="a81fdb47-3574-4bcc-b535-918707c6122e" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="IsRegistered_Should_Return_Correct_Result" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithNullLogger_ShouldThrowArgumentNullException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="037fb4c3-a8ea-ee08-3e77-392ce7ffc788">
+      <Execution id="a0bb7d4a-1114-44de-b20f-4afffe18c88e" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.HelloWorldToolTests" name="Constructor_WithNullLogger_ShouldThrowArgumentNullException" />
+    </UnitTest>
+    <UnitTest name="FileStatsTool_Integration_WithRealFile" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="f8192eec-9680-f7e3-f554-0544f5cdd234">
+      <Execution id="405f52d1-bd5c-49bb-8c6e-36ae5bc78671" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Integration.SystemIntegrationTests" name="FileStatsTool_Integration_WithRealFile" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithNullLogger_ShouldThrowArgumentNullException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="a37fd5c6-a973-e154-2910-c96d49764da2">
+      <Execution id="cd7829e0-242b-4a79-8c9f-56360b9f38ba" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.MathToolTests" name="Constructor_WithNullLogger_ShouldThrowArgumentNullException" />
+    </UnitTest>
+    <UnitTest name="Tool_ShouldImplementIToolInterface" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="69b6ec85-12a5-84a4-7dfd-f2a930ce4ffc">
+      <Execution id="98513b61-9707-4f31-ab62-fc38a8d84a2f" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.FileStatsToolTests" name="Tool_ShouldImplementIToolInterface" />
+    </UnitTest>
+    <UnitTest name="Unregistered_Service_Should_Throw_Exception" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="0a38bdaa-fb65-187d-dacd-58ee03d89712">
+      <Execution id="7bd3df8f-c559-4ce0-bc8e-78b0b6e1b614" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="Unregistered_Service_Should_Throw_Exception" />
+    </UnitTest>
+    <UnitTest name="Transient_Services_Should_Return_Different_Instances" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="fba6d366-afa9-52eb-29c4-c6b35434c247">
+      <Execution id="982c60a6-1e22-4551-a2f7-3d1946d48f08" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="Transient_Services_Should_Return_Different_Instances" />
+    </UnitTest>
+    <UnitTest name="Tool_ShouldBeResolvableFromContainer" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="a297fc5a-0aa3-b966-0800-352ce66431e9">
+      <Execution id="bc2365fa-95a2-4444-a075-e99300ea342f" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.WeatherToolTests" name="Tool_ShouldBeResolvableFromContainer" />
+    </UnitTest>
+    <UnitTest name="Container_NullInputs_ShouldHandleGracefully" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="e94e5b9d-1305-7d79-0e0a-5ec3705ad02d">
+      <Execution id="df40e3a6-f3a5-40f3-867d-604de79d8aa1" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Performance.PerformanceAndEdgeCaseTests" name="Container_NullInputs_ShouldHandleGracefully" />
+    </UnitTest>
+    <UnitTest name="Factory_Registration_Should_Work" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="465ae658-3d1c-4106-b1e8-4ffb7fa3fb3b">
+      <Execution id="bde22d91-9af6-4fe0-9898-26d7a43b4071" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="Factory_Registration_Should_Work" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithValidLogger_ShouldCreateInstance" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="261478cf-743b-78dd-4c0e-47d088c0a623">
+      <Execution id="77146374-f548-4d17-80be-d3ae94ce8716" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.FileStatsToolTests" name="Constructor_WithValidLogger_ShouldCreateInstance" />
+    </UnitTest>
+    <UnitTest name="Concrete_Type_Registration_Should_Work" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="6faf74eb-a546-88de-c7dd-200c2d65c6a3">
+      <Execution id="3d524ca7-7c82-4e46-8fb9-2447bc32a08b" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="Concrete_Type_Registration_Should_Work" />
+    </UnitTest>
+    <UnitTest name="DependencyInjection_ShouldWorkAcrossAllComponents" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="57778727-c7b0-4b8f-a421-5cd65f25fc5d">
+      <Execution id="6bc991ca-e23e-4ec3-ae26-7f8f1dca362d" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Integration.SystemIntegrationTests" name="DependencyInjection_ShouldWorkAcrossAllComponents" />
+    </UnitTest>
+    <UnitTest name="GetToolInformation_ShouldReturnCorrectToolNames" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="9c7f6d2a-91f2-0bd1-7885-307ff60da6ed">
+      <Execution id="0bc0980f-d485-4130-923f-74928970f3db" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ToolRunnerTests" name="GetToolInformation_ShouldReturnCorrectToolNames" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithValidDependencies_ShouldCreateInstance" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="54a6e106-a964-7cd7-323c-b80d09b762d7">
+      <Execution id="12c82a7c-0a8f-4b41-a91e-1f5040aaca07" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.MathToolTests" name="Constructor_WithValidDependencies_ShouldCreateInstance" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithNullLogger_ShouldThrowArgumentNullException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="fe2ae131-3274-fe05-5a89-a848e236ac56">
+      <Execution id="67dddad5-0b3f-4bcd-898b-0a15b4aa0db0" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.FileStatsToolTests" name="Constructor_WithNullLogger_ShouldThrowArgumentNullException" />
+    </UnitTest>
+    <UnitTest name="Tool_ShouldImplementIToolInterface" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="a2002cb3-2a53-6cbb-5e7d-558674f922a4">
+      <Execution id="a89e6501-2dc0-4648-a01e-729709ae1eaa" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.HelloWorldToolTests" name="Tool_ShouldImplementIToolInterface" />
+    </UnitTest>
+    <UnitTest name="Execute_WithValidTestFile_ShouldNotThrowException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="159b5eae-9c08-6a46-a63a-4a4348cb99a9">
+      <Execution id="eb7c193a-5794-4e48-9466-8f744d345567" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.FileStatsToolTests" name="Execute_WithValidTestFile_ShouldNotThrowException" />
+    </UnitTest>
+    <UnitTest name="Circular_Dependency_Should_Throw_Exception" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="0c0f880d-29b9-67d5-8279-9357fbb071ac">
+      <Execution id="2b94b16a-b108-4ff4-9a93-7dfa4ccf2da7" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="Circular_Dependency_Should_Throw_Exception" />
+    </UnitTest>
+    <UnitTest name="Lazy_Services_ShouldDeferCreationProperly" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="c0a76a8d-586b-038e-0cf7-af78544bc42b">
+      <Execution id="e271fef3-a10c-4f8a-8e1d-1438b4cbd9a5" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Performance.PerformanceAndEdgeCaseTests" name="Lazy_Services_ShouldDeferCreationProperly" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithNullLogger_ShouldThrowArgumentNullException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="6e48cede-5224-bb49-1523-d5baedd7dec3">
+      <Execution id="f3c1f030-2a7a-4758-bda7-2ae989fe876e" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ToolRunnerTests" name="Constructor_WithNullLogger_ShouldThrowArgumentNullException" />
+    </UnitTest>
+    <UnitTest name="Name_ShouldReturnCorrectValue" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="9388de51-64d1-05d7-69ad-7b7a19019498">
+      <Execution id="6d11909c-b539-4f9a-b39c-5d62e29e1bc5" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.WeatherToolTests" name="Name_ShouldReturnCorrectValue" />
+    </UnitTest>
+    <UnitTest name="Constructor_Injection_Should_Work" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="71cc958b-3d41-59b8-833b-0071310dceef">
+      <Execution id="2c3beaf1-45e7-4161-9852-306bf0cdedc2" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="Constructor_Injection_Should_Work" />
+    </UnitTest>
+    <UnitTest name="Execute_WithNonexistentFile_ShouldNotThrowException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="d09c20fc-1165-cc0a-707e-8774688adde8">
+      <Execution id="27ace872-f1a1-47a6-b2a9-874c18dd6c98" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.FileStatsToolTests" name="Execute_WithNonexistentFile_ShouldNotThrowException" />
+    </UnitTest>
+    <UnitTest name="Container_UnregisteredService_ShouldProvideHelpfulError" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="4a54669f-1f40-ecd4-3f33-a1914893b9b2">
+      <Execution id="bdea36cc-ca84-4e8f-9958-3c8538eb0b7c" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Performance.PerformanceAndEdgeCaseTests" name="Container_UnregisteredService_ShouldProvideHelpfulError" />
+    </UnitTest>
+    <UnitTest name="ComplexDependencyGraph_ShouldResolve" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="73efbff8-90d5-e1d5-9632-7054b84597c2">
+      <Execution id="c0c39f86-a5a9-4158-8d05-bbf624e43ffe" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Integration.SystemIntegrationTests" name="ComplexDependencyGraph_ShouldResolve" />
+    </UnitTest>
+    <UnitTest name="Name_ShouldReturnCorrectValue" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="9b2dcc3e-8ac5-4662-4e66-3d7ebe895320">
+      <Execution id="611241fd-fece-4e4e-b8e3-5395a4bf370e" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.MathToolTests" name="Name_ShouldReturnCorrectValue" />
+    </UnitTest>
+    <UnitTest name="Lazy_Resolution_Should_Work" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="cb0e9ca5-b1e2-164a-8b42-43e0e4c2b215">
+      <Execution id="3758a8ca-182d-4624-a94d-4504a4e10493" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="Lazy_Resolution_Should_Work" />
+    </UnitTest>
+    <UnitTest name="LazyInitialization_ShouldWorkForAllTools" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="047f6526-2657-e479-49ac-bff907046962">
+      <Execution id="26ed375d-63a3-4de3-9443-bb3dd8c1d682" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Integration.SystemIntegrationTests" name="LazyInitialization_ShouldWorkForAllTools" />
+    </UnitTest>
+    <UnitTest name="Tool_ShouldImplementIToolInterface" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="e5e11437-16ab-7d6a-47c0-cca01dd9d842">
+      <Execution id="600f15f1-8168-493a-8a55-8b60bc25d7ca" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.MathToolTests" name="Tool_ShouldImplementIToolInterface" />
+    </UnitTest>
+    <UnitTest name="Container_HighVolumeResolution_ShouldPerformWell" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="a1e8a449-28b2-fee1-ca8c-590cac1cd323">
+      <Execution id="c51b1002-9f96-402f-86bc-20cda29b12fe" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Performance.PerformanceAndEdgeCaseTests" name="Container_HighVolumeResolution_ShouldPerformWell" />
+    </UnitTest>
+    <UnitTest name="Multiple_Constructors_Should_Pick_Greedy_Constructor" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="98599df8-0b20-5eaf-e9f5-d3bed686b92f">
+      <Execution id="fbeeb3aa-55aa-4305-996b-d1a95a440a31" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="Multiple_Constructors_Should_Pick_Greedy_Constructor" />
+    </UnitTest>
+    <UnitTest name="Register_And_Resolve_Service_Should_Work" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="85d758d0-250d-7f73-d9f5-ef634ecb0856">
+      <Execution id="f99fc456-b060-44eb-a077-6f01dc5c646b" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="Register_And_Resolve_Service_Should_Work" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithNullExpressionEvaluator_ShouldThrowArgumentNullException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="a96a7a24-e030-a271-c2cd-447ab3646c54">
+      <Execution id="a8b203e8-7652-4b59-84fd-862d361b231d" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.MathToolTests" name="Constructor_WithNullExpressionEvaluator_ShouldThrowArgumentNullException" />
+    </UnitTest>
+    <UnitTest name="ServiceLifetimes_ShouldBehaveProperly" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="321a8e6f-e28a-5caf-a883-d7f0f20c65be">
+      <Execution id="c2f83541-5b2a-444c-9334-f11d15886ea2" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Integration.SystemIntegrationTests" name="ServiceLifetimes_ShouldBehaveProperly" />
+    </UnitTest>
+    <UnitTest name="Execute_WithValidInput_ShouldNotThrowException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="20722e0b-c74f-6627-a339-ce4d9d52c450">
+      <Execution id="049c60c3-bd21-433e-b4e0-8415aa6e4fbb" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.MathToolTests" name="Execute_WithValidInput_ShouldNotThrowException" />
+    </UnitTest>
+    <UnitTest name="Execute_ShouldNotThrowException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="387621bb-d536-3975-80f1-47c830f78f80">
+      <Execution id="8ba704ff-fea2-400b-912a-06ba2a5bebd3" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.HelloWorldToolTests" name="Execute_ShouldNotThrowException" />
+    </UnitTest>
+    <UnitTest name="ConsoleLogger_LogMethods_ShouldNotThrowExceptions" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="1f9ac0d1-44cd-370b-15d9-2c7e745ad956">
+      <Execution id="6a31c245-952c-47a0-a129-c59b434afdf2" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.LoggerServiceTests" name="ConsoleLogger_LogMethods_ShouldNotThrowExceptions" />
+    </UnitTest>
+    <UnitTest name="Tool_ShouldBeResolvableFromContainer" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="32de6a84-f5d8-ef73-b6e4-ddddf274f7ac">
+      <Execution id="8b91eb1e-7a77-415b-9854-cf3ea91eee82" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.FileStatsToolTests" name="Tool_ShouldBeResolvableFromContainer" />
+    </UnitTest>
+    <UnitTest name="Tool_ShouldBeResolvableFromContainer" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="28d28df7-7b6a-44a5-5736-2b70eda3267c">
+      <Execution id="f33ec75d-5de6-4c6e-a7bb-1fd68c385a59" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.HelloWorldToolTests" name="Tool_ShouldBeResolvableFromContainer" />
+    </UnitTest>
+    <UnitTest name="Container_FactoryThrowsException_ShouldPropagateCorrectly" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="a5e3195c-c193-01ec-1d7c-c0b0d56b5549">
+      <Execution id="9e8e3fba-e4c4-4641-8eef-38b4a58b7ede" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Performance.PerformanceAndEdgeCaseTests" name="Container_FactoryThrowsException_ShouldPropagateCorrectly" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithNullLogger_ShouldThrowArgumentNullException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="2713fc11-0d9b-d7bd-7f43-4261eacdc74c">
+      <Execution id="8f52bc64-2728-4945-9ad4-1ee46b3237d1" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.WeatherToolTests" name="Constructor_WithNullLogger_ShouldThrowArgumentNullException" />
+    </UnitTest>
+    <UnitTest name="CompleteSystem_ShouldWorkEndToEnd" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="1153e6be-edb6-4937-5517-c1c3014cee6d">
+      <Execution id="69e0bfc1-869f-4065-b742-99d4d5e6589e" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Integration.SystemIntegrationTests" name="CompleteSystem_ShouldWorkEndToEnd" />
+    </UnitTest>
+    <UnitTest name="Tool_ShouldBeResolvableFromContainer" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="9af409d7-6adf-f7a5-32ca-932a0ba1763c">
+      <Execution id="39c1008e-93bc-4bf6-9dee-d9ed261f12a2" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.MathToolTests" name="Tool_ShouldBeResolvableFromContainer" />
+    </UnitTest>
+    <UnitTest name="Nested_Dependencies_Should_Resolve" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="042e28df-8a64-66fb-4af5-b220d00f91f7">
+      <Execution id="4e201f67-b91f-40d3-8e0d-9f3b9ff974a2" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="Nested_Dependencies_Should_Resolve" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithValidDependencies_ShouldCreateInstance" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="c0ba638d-74f3-d041-6ba8-eb381a5e5279">
+      <Execution id="1b302220-9400-4aff-8bed-130203422a16" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.WeatherToolTests" name="Constructor_WithValidDependencies_ShouldCreateInstance" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithValidLogger_ShouldCreateInstance" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="7b7dc712-8e44-870a-ada4-37499c8b9779">
+      <Execution id="c9f884e2-c978-4e78-b5b2-1c32b10d03ba" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.HelloWorldToolTests" name="Constructor_WithValidLogger_ShouldCreateInstance" />
+    </UnitTest>
+    <UnitTest name="Constructor_WithValidContainerAndLogger_ShouldCreateInstance" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="a82cacbc-4c4f-1e07-fc88-5752b32a828d">
+      <Execution id="d477a7e7-9a94-44c3-b751-b55bdf8f4f69" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ToolRunnerTests" name="Constructor_WithValidContainerAndLogger_ShouldCreateInstance" />
+    </UnitTest>
+    <UnitTest name="Execute_WithExitInput_ShouldNotThrowException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="5090f867-dcbb-b105-b246-7024b0519b13">
+      <Execution id="74d1b35a-95db-4172-a0c7-66f9602f7f9c" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.WeatherToolTests" name="Execute_WithExitInput_ShouldNotThrowException" />
+    </UnitTest>
+    <UnitTest name="Singleton_Services_Should_Return_Same_Instance" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="a50985a5-413e-cf28-fe98-7f68cb2a43f8">
+      <Execution id="b482871e-8705-435d-bf56-23183f2119df" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.ContainerTests" name="Singleton_Services_Should_Return_Same_Instance" />
+    </UnitTest>
+    <UnitTest name="ConsoleLogger_ShouldImplementILogger" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="f1d823e7-8209-7854-b04d-a7af1fdf7d59">
+      <Execution id="d48b0a2a-282f-4a70-87a5-4289100ab5a4" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.LoggerServiceTests" name="ConsoleLogger_ShouldImplementILogger" />
+    </UnitTest>
+    <UnitTest name="ConsoleLogger_Transient_ShouldReturnDifferentInstances" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="84993ff6-9782-5f27-3300-dda49a1d1ea0">
+      <Execution id="952234de-82c9-4fdc-abfd-8f6035e5051b" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.LoggerServiceTests" name="ConsoleLogger_Transient_ShouldReturnDifferentInstances" />
+    </UnitTest>
+    <UnitTest name="ConsoleLogger_Singleton_ShouldReturnSameInstance" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="b14e8a86-c09c-3880-007c-c7acb0f76d56">
+      <Execution id="5236a89e-75a5-47aa-9946-fd3a392b13b7" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.LoggerServiceTests" name="ConsoleLogger_Singleton_ShouldReturnSameInstance" />
+    </UnitTest>
+    <UnitTest name="Tool_ShouldImplementIToolInterface" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="5f8afd73-8e17-e8fb-6420-6d0a1f7226bf">
+      <Execution id="ef62bcbd-13e8-4af0-965b-66a885e49ed6" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.WeatherToolTests" name="Tool_ShouldImplementIToolInterface" />
+    </UnitTest>
+    <UnitTest name="Execute_WithKnownCity_ShouldNotThrowException" storage="c:\users\eldar\riderprojects\steamdicontainer\steamdicontainer.tests\bin\debug\net8.0\steamdicontainer.tests.dll" id="c9a511e2-6227-a903-342b-20f3f7b42567">
+      <Execution id="47c25c2f-03ee-47b3-a15b-bdfb9338f141" />
+      <TestMethod codeBase="C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SteamDiContainer.Tests.Unit.WeatherToolTests" name="Execute_WithKnownCity_ShouldNotThrowException" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="6e48cede-5224-bb49-1523-d5baedd7dec3" executionId="f3c1f030-2a7a-4758-bda7-2ae989fe876e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b14e8a86-c09c-3880-007c-c7acb0f76d56" executionId="5236a89e-75a5-47aa-9946-fd3a392b13b7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a50985a5-413e-cf28-fe98-7f68cb2a43f8" executionId="b482871e-8705-435d-bf56-23183f2119df" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fba6d366-afa9-52eb-29c4-c6b35434c247" executionId="982c60a6-1e22-4551-a2f7-3d1946d48f08" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="387621bb-d536-3975-80f1-47c830f78f80" executionId="8ba704ff-fea2-400b-912a-06ba2a5bebd3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c9a511e2-6227-a903-342b-20f3f7b42567" executionId="47c25c2f-03ee-47b3-a15b-bdfb9338f141" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f8192eec-9680-f7e3-f554-0544f5cdd234" executionId="405f52d1-bd5c-49bb-8c6e-36ae5bc78671" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="73efbff8-90d5-e1d5-9632-7054b84597c2" executionId="c0c39f86-a5a9-4158-8d05-bbf624e43ffe" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e94e5b9d-1305-7d79-0e0a-5ec3705ad02d" executionId="df40e3a6-f3a5-40f3-867d-604de79d8aa1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c0a76a8d-586b-038e-0cf7-af78544bc42b" executionId="e271fef3-a10c-4f8a-8e1d-1438b4cbd9a5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7f5c723f-3f98-e4ae-a5ed-3e1370ad5041" executionId="3f553d8d-dd94-4a00-9eb9-e9d179f60b02" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9388de51-64d1-05d7-69ad-7b7a19019498" executionId="6d11909c-b539-4f9a-b39c-5d62e29e1bc5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="465ae658-3d1c-4106-b1e8-4ffb7fa3fb3b" executionId="bde22d91-9af6-4fe0-9898-26d7a43b4071" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e5e11437-16ab-7d6a-47c0-cca01dd9d842" executionId="600f15f1-8168-493a-8a55-8b60bc25d7ca" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9af409d7-6adf-f7a5-32ca-932a0ba1763c" executionId="39c1008e-93bc-4bf6-9dee-d9ed261f12a2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fe72e0bd-50fc-1660-493a-2e8013a4fcae" executionId="c636f546-ddc4-45d4-bec3-1c2f9b6b8dc7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="047f6526-2657-e479-49ac-bff907046962" executionId="26ed375d-63a3-4de3-9443-bb3dd8c1d682" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2713fc11-0d9b-d7bd-7f43-4261eacdc74c" executionId="8f52bc64-2728-4945-9ad4-1ee46b3237d1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="20722e0b-c74f-6627-a339-ce4d9d52c450" executionId="049c60c3-bd21-433e-b4e0-8415aa6e4fbb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a297fc5a-0aa3-b966-0800-352ce66431e9" executionId="bc2365fa-95a2-4444-a075-e99300ea342f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="84993ff6-9782-5f27-3300-dda49a1d1ea0" executionId="952234de-82c9-4fdc-abfd-8f6035e5051b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="69b6ec85-12a5-84a4-7dfd-f2a930ce4ffc" executionId="98513b61-9707-4f31-ab62-fc38a8d84a2f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="31725d81-2999-e488-49e5-284a640ef6fd" executionId="2da0cbda-f82e-4f97-8b57-dd17505875d2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="321a8e6f-e28a-5caf-a883-d7f0f20c65be" executionId="c2f83541-5b2a-444c-9334-f11d15886ea2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="753fc9ec-ffb2-4b3e-ff75-e970637610e9" executionId="0617ca88-3ec0-433b-8911-c6455777d9a2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cb0e9ca5-b1e2-164a-8b42-43e0e4c2b215" executionId="3758a8ca-182d-4624-a94d-4504a4e10493" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="09c42d40-c725-6967-291d-df041f49cf78" executionId="350a8bed-37a4-4401-8eba-4e3926e26b4b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5090f867-dcbb-b105-b246-7024b0519b13" executionId="74d1b35a-95db-4172-a0c7-66f9602f7f9c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0c0f880d-29b9-67d5-8279-9357fbb071ac" executionId="2b94b16a-b108-4ff4-9a93-7dfa4ccf2da7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fe2ae131-3274-fe05-5a89-a848e236ac56" executionId="67dddad5-0b3f-4bcd-898b-0a15b4aa0db0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="308da967-d776-9a6f-761d-402178e17940" executionId="4df316c9-7561-45eb-846f-b8eabba711db" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="71cc958b-3d41-59b8-833b-0071310dceef" executionId="2c3beaf1-45e7-4161-9852-306bf0cdedc2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8829975f-ac9d-432f-5eaf-9d00396aa0dd" executionId="0dfe6192-0de2-4cd3-bec6-38eb72e3b0b3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7b56b9a2-3d18-a4ed-3196-8e31a5d96fe9" executionId="c3874d25-7d94-49e6-949e-e2b70f614abf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4464e651-0fd2-f7d6-c8a0-2217bf1b0f68" executionId="83e42704-2b6c-4b6f-91db-9f2acf82f2e6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f1d823e7-8209-7854-b04d-a7af1fdf7d59" executionId="d48b0a2a-282f-4a70-87a5-4289100ab5a4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1153e6be-edb6-4937-5517-c1c3014cee6d" executionId="69e0bfc1-869f-4065-b742-99d4d5e6589e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5f8afd73-8e17-e8fb-6420-6d0a1f7226bf" executionId="ef62bcbd-13e8-4af0-965b-66a885e49ed6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="32de6a84-f5d8-ef73-b6e4-ddddf274f7ac" executionId="8b91eb1e-7a77-415b-9854-cf3ea91eee82" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d09c20fc-1165-cc0a-707e-8774688adde8" executionId="27ace872-f1a1-47a6-b2a9-874c18dd6c98" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9c7f6d2a-91f2-0bd1-7885-307ff60da6ed" executionId="0bc0980f-d485-4130-923f-74928970f3db" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a96a7a24-e030-a271-c2cd-447ab3646c54" executionId="a8b203e8-7652-4b59-84fd-862d361b231d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="85d758d0-250d-7f73-d9f5-ef634ecb0856" executionId="f99fc456-b060-44eb-a077-6f01dc5c646b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c0ba638d-74f3-d041-6ba8-eb381a5e5279" executionId="1b302220-9400-4aff-8bed-130203422a16" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a82cacbc-4c4f-1e07-fc88-5752b32a828d" executionId="d477a7e7-9a94-44c3-b751-b55bdf8f4f69" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4a54669f-1f40-ecd4-3f33-a1914893b9b2" executionId="bdea36cc-ca84-4e8f-9958-3c8538eb0b7c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="28d28df7-7b6a-44a5-5736-2b70eda3267c" executionId="f33ec75d-5de6-4c6e-a7bb-1fd68c385a59" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="159b5eae-9c08-6a46-a63a-4a4348cb99a9" executionId="eb7c193a-5794-4e48-9466-8f744d345567" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0a38bdaa-fb65-187d-dacd-58ee03d89712" executionId="7bd3df8f-c559-4ce0-bc8e-78b0b6e1b614" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="54a6e106-a964-7cd7-323c-b80d09b762d7" executionId="12c82a7c-0a8f-4b41-a91e-1f5040aaca07" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="98599df8-0b20-5eaf-e9f5-d3bed686b92f" executionId="fbeeb3aa-55aa-4305-996b-d1a95a440a31" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a5e3195c-c193-01ec-1d7c-c0b0d56b5549" executionId="9e8e3fba-e4c4-4641-8eef-38b4a58b7ede" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="261478cf-743b-78dd-4c0e-47d088c0a623" executionId="77146374-f548-4d17-80be-d3ae94ce8716" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a35df09c-8d1a-be36-f194-33cd53b84817" executionId="467d71d7-a2cc-4280-a4df-b4df59f4d316" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a2002cb3-2a53-6cbb-5e7d-558674f922a4" executionId="a89e6501-2dc0-4648-a01e-729709ae1eaa" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="215b74d7-92ca-92d5-6f1d-93afb19083bc" executionId="29346ddc-42bc-440a-8299-cce4fa23b08f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4e4d7b02-b546-241a-cdee-8c5475d5976e" executionId="d4f15dbc-a6a0-4e7e-ab2f-2864bafa2e39" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7b7dc712-8e44-870a-ada4-37499c8b9779" executionId="c9f884e2-c978-4e78-b5b2-1c32b10d03ba" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="57778727-c7b0-4b8f-a421-5cd65f25fc5d" executionId="6bc991ca-e23e-4ec3-ae26-7f8f1dca362d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="042e28df-8a64-66fb-4af5-b220d00f91f7" executionId="4e201f67-b91f-40d3-8e0d-9f3b9ff974a2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8db332c0-8745-9fd9-2a6c-53f90bf9634b" executionId="eecbcd89-3a0e-4eb7-b23c-d8602bbd2134" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5c7a35d3-f52b-53a3-d2f0-4beee7aecb1b" executionId="a81fdb47-3574-4bcc-b535-918707c6122e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a37fd5c6-a973-e154-2910-c96d49764da2" executionId="cd7829e0-242b-4a79-8c9f-56360b9f38ba" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6faf74eb-a546-88de-c7dd-200c2d65c6a3" executionId="3d524ca7-7c82-4e46-8fb9-2447bc32a08b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5153c7e9-6687-9729-8280-90dacd535bea" executionId="afd4e472-7b70-48f7-9730-afda335fc9d9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1f9ac0d1-44cd-370b-15d9-2c7e745ad956" executionId="6a31c245-952c-47a0-a129-c59b434afdf2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a1e8a449-28b2-fee1-ca8c-590cac1cd323" executionId="c51b1002-9f96-402f-86bc-20cda29b12fe" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="037fb4c3-a8ea-ee08-3e77-392ce7ffc788" executionId="a0bb7d4a-1114-44de-b20f-4afffe18c88e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9b2dcc3e-8ac5-4662-4e66-3d7ebe895320" executionId="611241fd-fece-4e4e-b8e3-5395a4bf370e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="69" executed="69" passed="68" failed="1" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 4.5.0.0: Test execution started&#xD;
+Running all tests in C:\Users\eldar\RiderProjects\SteamDiContainer\SteamDiContainer.Tests\bin\Debug\net8.0\SteamDiContainer.Tests.dll&#xD;
+   NUnit3TestExecutor discovered 69 of 69 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+NUnit Adapter 4.5.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8155892+03:00">
+        <Text>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8183287+03:00">
+        <Text>[INFO] 20:53:16 - [Lazy Init] Creating FileStatsTool...&#xD;
+[LOG] 20:53:16 - Executing FileStatsTool...&#xD;
+Enter file path: [LOG] 20:53:16 - Analyzing file: C:\Users\eldar\AppData\Local\Temp\tmpj0h3xu.tmp&#xD;
+&#xD;
+=== FILE STATISTICS ===&#xD;
+File: tmpj0h3xu.tmp&#xD;
+Full Path: C:\Users\eldar\AppData\Local\Temp\tmpj0h3xu.tmp&#xD;
+Size: 68 bytes&#xD;
+Lines: 3&#xD;
+Words: 14&#xD;
+Characters: 68&#xD;
+Characters (no spaces): 55&#xD;
+Average words per line: 4.67&#xD;
+Average characters per line: 22.67&#xD;
+&#xD;
+[LOG] 20:53:16 - File analysis completed - Lines: 3, Words: 14, Characters: 68&#xD;
+[LOG] 20:53:16 - FileStatsTool execution completed.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8228552+03:00">
+        <Text>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8963516+03:00">
+        <Text>[INFO] 20:53:16 - [Lazy Init] Creating FileStatsTool...&#xD;
+[LOG] 20:53:16 - Executing FileStatsTool...&#xD;
+Enter file path: [ERROR] 20:53:16 - File not found: nonexistent_file.txt&#xD;
+File not found: nonexistent_file.txt&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8965450+03:00">
+        <Text>[INFO] 20:53:16 - [Lazy Init] Creating FileStatsTool...&#xD;
+[LOG] 20:53:16 - Executing FileStatsTool...&#xD;
+Enter file path: [LOG] 20:53:16 - Analyzing file: C:\Users\eldar\AppData\Local\Temp\tmpl2l3p4.tmp&#xD;
+&#xD;
+=== FILE STATISTICS ===&#xD;
+File: tmpl2l3p4.tmp&#xD;
+Full Path: C:\Users\eldar\AppData\Local\Temp\tmpl2l3p4.tmp&#xD;
+Size: 65 bytes&#xD;
+Lines: 3&#xD;
+Words: 12&#xD;
+Characters: 65&#xD;
+Characters (no spaces): 54&#xD;
+Average words per line: 4.00&#xD;
+Average characters per line: 21.67&#xD;
+&#xD;
+[LOG] 20:53:16 - File analysis completed - Lines: 3, Words: 12, Characters: 65&#xD;
+[LOG] 20:53:16 - FileStatsTool execution completed.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8971094+03:00">
+        <Text>[INFO] 20:53:16 - [Lazy Init] Creating HelloWorldTool...&#xD;
+[LOG] 20:53:16 - Executing HelloWorld tool...&#xD;
+&#xD;
+Hello, World!&#xD;
+&#xD;
+[LOG] 20:53:16 - HelloWorld tool execution completed.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8977708+03:00">
+        <Text>[LOG] 20:53:16 - Test log message&#xD;
+[INFO] 20:53:16 - Test info message&#xD;
+[ERROR] 20:53:16 - Test error message&#xD;
+[WARN] 20:53:16 - Test warning message&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8982321+03:00">
+        <Text>[INFO] 20:53:16 - [Lazy Init] Creating MathTool...&#xD;
+[LOG] 20:53:16 - Executing Enhanced MathTool...&#xD;
+&#xD;
+=== Enhanced Mathematical Calculator ===&#xD;
+Features:&#xD;
+1. Expression Mode - Evaluate complex mathematical expressions&#xD;
+2. Basic Mode - Simple two-number operations&#xD;
+Examples:&#xD;
+  Expression: '2 + 3 * 4', 'sqrt(16)', 'sin(3.14159/2)'&#xD;
+  Basic: Two numbers with operation (+, -, *, /, ^, %)&#xD;
+&#xD;
+Select calculation mode:&#xD;
+1. Expression Mode (e.g., '2 + 3 * sqrt(16)')&#xD;
+2. Basic Mode (two numbers + operation)&#xD;
+0. Exit&#xD;
+Choice (1/2/0): &#xD;
+--- Basic Mode ---&#xD;
+Enter first number: [LOG] 20:53:16 - Successfully parsed '5' as 5 using current culture&#xD;
+Enter second number: [LOG] 20:53:16 - Successfully parsed '3' as 3 using current culture&#xD;
+Operation (+, -, *, /, ^, %): [LOG] 20:53:16 - Calculating: 5 + 3&#xD;
+[LOG] 20:53:16 - Result: 5 + 3 = 8&#xD;
+&#xD;
+Result: 5 + 3 = 8&#xD;
+&#xD;
+Perform another calculation? (y/n): [LOG] 20:53:16 - Enhanced MathTool execution completed.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8988735+03:00">
+        <Text>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8990539+03:00">
+        <Text>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8992028+03:00">
+        <Text>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8993538+03:00">
+        <Text>[LOG] 20:53:16 - Registered 4 tools for lazy initialization.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:16.8996876+03:00">
+        <Text>[INFO] 20:53:16 - [Lazy Init] Creating WeatherTool...&#xD;
+[LOG] 20:53:16 - Executing Enhanced WeatherTool...&#xD;
+&#xD;
+=== Enhanced Weather Information Tool ===&#xD;
+Features:&#xD;
+• Real-time weather data from OpenWeatherMap API&#xD;
+• Automatic fallback to mock data if API unavailable&#xD;
+• Support for cities worldwide&#xD;
+&#xD;
+Enter city name (or 'exit' to quit): [LOG] 20:53:16 - Enhanced WeatherTool execution completed.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:17.0309507+03:00">
+        <Text>[INFO] 20:53:16 - [Lazy Init] Creating WeatherTool...&#xD;
+[LOG] 20:53:16 - Executing Enhanced WeatherTool...&#xD;
+&#xD;
+=== Enhanced Weather Information Tool ===&#xD;
+Features:&#xD;
+• Real-time weather data from OpenWeatherMap API&#xD;
+• Automatic fallback to mock data if API unavailable&#xD;
+• Support for cities worldwide&#xD;
+&#xD;
+Enter city name (or 'exit' to quit): Fetching weather data...&#xD;
+[LOG] 20:53:16 - HTTP GET: http://api.openweathermap.org/data/2.5/weather?q=London&amp;appid=demo_key&amp;units=metric&#xD;
+[ERROR] 20:53:17 - HTTP error: Response status code does not indicate success: 401 (Unauthorized).&#xD;
+[WARN] 20:53:17 - API call failed: Response status code does not indicate success: 401 (Unauthorized).. Using mock data.&#xD;
+&#xD;
+=== WEATHER REPORT ===&#xD;
+\ud83d\udccd Location: London, GB&#xD;
+\ud83c\udf21️  Temperature: 10.0°C&#xD;
+☁️  Condition: Cloudy&#xD;
+\ud83d\udca7 Humidity: 56%&#xD;
+\ud83d\udca8 Wind Speed: 12.0 km/h&#xD;
+\ud83d\udcca Pressure: 1015 hPa&#xD;
+\ud83d\udd50 Updated: 20:53:17&#xD;
+\ud83d\udce1 Data Source: Mock Data&#xD;
+&#xD;
+[LOG] 20:53:17 - Weather displayed for London: 10°C, Cloudy&#xD;
+Check weather for another city? (y/n): [LOG] 20:53:17 - Enhanced WeatherTool execution completed.&#xD;
+</Text>
+      </RunInfo>
+      <RunInfo computerName="ELDAR-ASLANBEIL" outcome="Warning" timestamp="2025-08-24T20:53:17.1545983+03:00">
+        <Text>[INFO] 20:53:17 - [Lazy Init] Creating WeatherTool...&#xD;
+[LOG] 20:53:17 - Executing Enhanced WeatherTool...&#xD;
+&#xD;
+=== Enhanced Weather Information Tool ===&#xD;
+Features:&#xD;
+• Real-time weather data from OpenWeatherMap API&#xD;
+• Automatic fallback to mock data if API unavailable&#xD;
+• Support for cities worldwide&#xD;
+&#xD;
+Enter city name (or 'exit' to quit): Fetching weather data...&#xD;
+[LOG] 20:53:17 - HTTP GET: http://api.openweathermap.org/data/2.5/weather?q=UnknownCityName&amp;appid=demo_key&amp;units=metric&#xD;
+[ERROR] 20:53:17 - HTTP error: Response status code does not indicate success: 401 (Unauthorized).&#xD;
+[WARN] 20:53:17 - API call failed: Response status code does not indicate success: 401 (Unauthorized).. Using mock data.&#xD;
+&#xD;
+=== WEATHER REPORT ===&#xD;
+\ud83d\udccd Location: UnknownCityName, Unknown&#xD;
+\ud83c\udf21️  Temperature: 20.0°C&#xD;
+☁️  Condition: Sunny&#xD;
+\ud83d\udca7 Humidity: 36%&#xD;
+\ud83d\udca8 Wind Speed: 23.0 km/h&#xD;
+\ud83d\udcca Pressure: 980 hPa&#xD;
+\ud83d\udd50 Updated: 20:53:17&#xD;
+\ud83d\udce1 Data Source: Mock Data&#xD;
+&#xD;
+[LOG] 20:53:17 - Weather displayed for UnknownCityName: 20°C, Sunny&#xD;
+Check weather for another city? (y/n): [LOG] 20:53:17 - Enhanced WeatherTool execution completed.&#xD;
+</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

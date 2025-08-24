@@ -1,0 +1,26 @@
+Steam DI Container & Modular Tool System - Enhanced Edition
+============================================================
+
+This is a comprehensive sample file for testing the FileStatsTool.
+It contains multiple lines with varying word counts and structures.
+
+Features demonstrated in this project:
+• Custom Dependency Injection Container with SOLID principles
+• Advanced mathematical expression evaluation using NCalc
+• Real-time weather data integration with OpenWeatherMap API
+• Comprehensive testing strategy (Unit, Integration, Performance)
+• Professional software architecture with design patterns
+
+Some numbers for calculation: 42, 3.14159, 2.71828, 1.41421
+Math expressions: 2 + 3 * sqrt(16) = 14
+Temperature conversions: 20°C = 68°F, 0°C = 32°F
+
+This file serves as a practical example for:
+1. Line counting functionality
+2. Word counting analysis  
+3. Character counting (with and without spaces)
+4. File size calculation
+5. Statistical analysis (averages, ratios)
+
+The FileStatsTool will analyze all this content and provide detailed statistics.
+Thanks for testing the Steam DI Container system! 🚀
