@@ -109,4 +109,29 @@ public class ServiceDescriptor
     {
         return new ServiceDescriptor(typeof(TService), container => factory(container), ServiceLifetime.Singleton);
     }
+
+    /// <summary>
+    /// Creates a scoped service descriptor
+    /// </summary>
+    /// <typeparam name="TService">The service type</typeparam>
+    /// <typeparam name="TImplementation">The implementation type</typeparam>
+    /// <returns>A new service descriptor</returns>
+    public static ServiceDescriptor Scoped<TService, TImplementation>()
+        where TImplementation : class, TService
+        where TService : class
+    {
+        return new ServiceDescriptor(typeof(TService), typeof(TImplementation), ServiceLifetime.Scoped);
+    }
+
+    /// <summary>
+    /// Creates a scoped service descriptor with factory
+    /// </summary>
+    /// <typeparam name="TService">The service type</typeparam>
+    /// <param name="factory">The factory function</param>
+    /// <returns>A new service descriptor</returns>
+    public static ServiceDescriptor Scoped<TService>(Func<IContainer, TService> factory)
+        where TService : class
+    {
+        return new ServiceDescriptor(typeof(TService), container => factory(container), ServiceLifetime.Scoped);
+    }
 }
