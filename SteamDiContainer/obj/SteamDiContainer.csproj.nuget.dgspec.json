@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\eldar\\RiderProjects\\SteamDiContainer\\SteamDiContainer\\SteamDiContainer.csproj": {}
+    "/home/runner/workspace/SteamDiContainer/SteamDiContainer.csproj": {}
   },
   "projects": {
-    "C:\\Users\\eldar\\RiderProjects\\SteamDiContainer\\SteamDiContainer\\SteamDiContainer.csproj": {
+    "/home/runner/workspace/SteamDiContainer/SteamDiContainer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\eldar\\RiderProjects\\SteamDiContainer\\SteamDiContainer\\SteamDiContainer.csproj",
+        "projectUniqueName": "/home/runner/workspace/SteamDiContainer/SteamDiContainer.csproj",
         "projectName": "SteamDiContainer",
-        "projectPath": "C:\\Users\\eldar\\RiderProjects\\SteamDiContainer\\SteamDiContainer\\SteamDiContainer.csproj",
-        "packagesPath": "C:\\Users\\eldar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\eldar\\RiderProjects\\SteamDiContainer\\SteamDiContainer\\obj\\",
+        "projectPath": "/home/runner/workspace/SteamDiContainer/SteamDiContainer.csproj",
+        "packagesPath": "/home/runner/.nuget/packages/",
+        "outputPath": "/home/runner/workspace/SteamDiContainer/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\eldar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/home/runner/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -64,7 +64,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.405/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/nix/store/xd9xy9mf4wmmlcdk51kzvsrnazqsajfz-dotnet-sdk-8.0.412/share/dotnet/sdk/8.0.412/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
