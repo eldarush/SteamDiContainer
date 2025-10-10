@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "2zF/9wQODWI=",
+  "dgSpecHash": "kCpQt1XjQFM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\eldar\\RiderProjects\\SteamDiContainer\\SteamDiContainer\\SteamDiContainer.csproj",
+  "projectFilePath": "/home/runner/workspace/SteamDiContainer/SteamDiContainer.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\eldar\\.nuget\\packages\\antlr\\3.5.0.2\\antlr.3.5.0.2.nupkg.sha512",
-    "C:\\Users\\eldar\\.nuget\\packages\\ncalc-edge\\1.5.0\\ncalc-edge.1.5.0.nupkg.sha512"
+    "/home/runner/.nuget/packages/antlr/3.5.0.2/antlr.3.5.0.2.nupkg.sha512",
+    "/home/runner/.nuget/packages/ncalc-edge/1.5.0/ncalc-edge.1.5.0.nupkg.sha512"
   ],
   "logs": [
     {
