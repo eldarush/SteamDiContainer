@@ -62,4 +62,17 @@ public interface IContainer
     /// <param name="type">The type to check</param>
     /// <returns>True if the service is registered, false otherwise</returns>
     bool IsRegistered(Type type);
+
+    /// <summary>
+    /// Creates a new service scope
+    /// </summary>
+    /// <returns>A new service scope</returns>
+    IServiceScope CreateScope();
+
+    /// <summary>
+    /// Resolves a service asynchronously from the container
+    /// </summary>
+    /// <typeparam name="T">The type to resolve</typeparam>
+    /// <returns>A task containing an instance of the requested type</returns>
+    Task<T> ResolveAsync<T>() where T : class;
 }

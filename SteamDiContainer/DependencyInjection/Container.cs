@@ -11,6 +11,7 @@ public class Container : IContainer
 {
     private readonly ConcurrentDictionary<Type, ServiceDescriptor> _services;
     private readonly ThreadLocal<HashSet<Type>> _resolutionStack;
+    private readonly AsyncLocal<ServiceScope?> _currentScope;
 
     /// <summary>
     /// Initializes a new instance of the Container class
@@ -19,6 +20,34 @@ public class Container : IContainer
     {
         _services = new ConcurrentDictionary<Type, ServiceDescriptor>();
         _resolutionStack = new ThreadLocal<HashSet<Type>>(() => new HashSet<Type>());
+        _currentScope = new AsyncLocal<ServiceScope?>();
+    }
+
+    /// <summary>
+    /// Creates a new service scope
+    /// </summary>
+    public IServiceScope CreateScope()
+    {
+        var parentScope = _currentScope.Value;
+        var scope = new ServiceScope(this, parentScope);
+        _currentScope.Value = scope;
+        return scope;
+    }
+
+    /// <summary>
+    /// Restores the parent scope after disposal (internal use only)
+    /// </summary>
+    internal void RestoreScopeAfterDisposal(ServiceScope? parentScope)
+    {
+        _currentScope.Value = parentScope;
+    }
+
+    /// <summary>
+    /// Resolves a service asynchronously from the container
+    /// </summary>
+    public Task<T> ResolveAsync<T>() where T : class
+    {
+        return Task.FromResult(Resolve<T>());
     }
 
     /// <summary>
@@ -146,6 +175,18 @@ public class Container : IContainer
                 serviceDescriptor.SingletonInstance = instance;
                 return instance;
             }
+        }
+
+        // Handle scoped lifetime
+        if (serviceDescriptor.Lifetime == ServiceLifetime.Scoped)
+        {
+            var currentScope = _currentScope.Value;
+            if (currentScope == null)
+            {
+                throw new InvalidOperationException($"Cannot resolve scoped service '{serviceDescriptor.ServiceType.Name}' outside of a scope.");
+            }
+
+            return currentScope.ScopedInstances.GetOrAdd(serviceDescriptor.ServiceType, _ => CreateInstanceInternal(serviceDescriptor));
         }
 
         // Handle transient lifetime

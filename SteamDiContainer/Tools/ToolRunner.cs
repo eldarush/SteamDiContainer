@@ -4,13 +4,13 @@ using SteamDiContainer.Services;
 namespace SteamDiContainer.Tools;
 
 /// <summary>
-/// Manages and executes tools using lazy initialization
+/// Manages and executes tools using lazy initialization with scoped contexts
 /// </summary>
 public class ToolRunner
 {
     private readonly IContainer _container;
     private readonly ILogger _logger;
-    private readonly Dictionary<string, Lazy<ITool>> _availableTools;
+    private readonly Dictionary<string, Type> _availableTools;
 
     /// <summary>
     /// Initializes a new instance of ToolRunner
@@ -21,23 +21,24 @@ public class ToolRunner
     {
         _container = container ?? throw new ArgumentNullException(nameof(container));
         _logger = logger ?? throw new ArgumentNullException(nameof(logger));
-        _availableTools = new Dictionary<string, Lazy<ITool>>();
+        _availableTools = new Dictionary<string, Type>();
         
         RegisterTools();
     }
 
     /// <summary>
-    /// Registers all available tools with lazy initialization
+    /// Registers all available tools from the current assembly
     /// </summary>
     private void RegisterTools()
     {
-        // Register tools lazily - they won't be created until first accessed
-        _availableTools["HelloWorldTool"] = new Lazy<ITool>(() => _container.Resolve<HelloWorldTool>());
-        _availableTools["MathTool"] = new Lazy<ITool>(() => _container.Resolve<MathTool>());
-        _availableTools["FileStatsTool"] = new Lazy<ITool>(() => _container.Resolve<FileStatsTool>());
-        _availableTools["WeatherTool"] = new Lazy<ITool>(() => _container.Resolve<WeatherTool>());
+        var toolTypes = ToolLoader.LoadToolsFromCurrentAssembly();
+        
+        foreach (var toolType in toolTypes)
+        {
+            _availableTools[toolType.Name] = toolType;
+        }
 
-        _logger.Log($"Registered {_availableTools.Count} tools for lazy initialization.");
+        _logger.Log($"Registered {_availableTools.Count} tools from assembly.");
     }
 
     /// <summary>
@@ -154,7 +155,7 @@ public class ToolRunner
     }
 
     /// <summary>
-    /// Executes the selected tools
+    /// Executes the selected tools asynchronously with scoped context
     /// </summary>
     /// <param name="selectedToolNames">List of tool names to execute</param>
     private void ExecuteSelectedTools(List<string> selectedToolNames)
@@ -165,14 +166,27 @@ public class ToolRunner
 
         foreach (var toolName in selectedToolNames)
         {
+            ExecuteToolInScopeAsync(toolName).GetAwaiter().GetResult();
+        }
+    }
+
+    /// <summary>
+    /// Executes a single tool within its own scoped context
+    /// </summary>
+    /// <param name="toolName">The name of the tool to execute</param>
+    private async Task ExecuteToolInScopeAsync(string toolName)
+    {
+        using (var scope = _container.CreateScope())
+        {
             try
             {
                 Console.WriteLine($"--- Executing {toolName} ---");
+                _logger.LogInfo($"[Scoped Context] Creating {toolName}...");
                 
-                // Lazy initialization happens here when .Value is accessed
-                var tool = _availableTools[toolName].Value;
+                var toolType = _availableTools[toolName];
+                var tool = (ITool)scope.ServiceProvider.Resolve(toolType);
                 
-                tool.Execute();
+                await Task.Run(() => tool.Execute());
                 
                 Console.WriteLine($"--- {toolName} completed ---");
                 Console.WriteLine();

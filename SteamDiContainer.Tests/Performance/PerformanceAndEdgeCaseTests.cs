@@ -127,19 +127,26 @@ public class PerformanceAndEdgeCaseTests
     {
         // Arrange
         var container = new Container();
-        const int serviceCount = 100;
+        const int serviceCount = 10;
         
-        // Register many unique services
+        // Register unique services using different generic types
         var typeList = new[] { typeof(int), typeof(string), typeof(double), typeof(float), typeof(long), typeof(short), typeof(byte), typeof(char), typeof(bool), typeof(decimal) };
         for (int i = 0; i < serviceCount; i++)
         {
-            var closedGenericType = typeof(TestService<>).MakeGenericType(typeList[i % typeList.Length]);
-            var registerMethod = typeof(Container).GetMethod("Register", new[] { typeof(ServiceLifetime) });
+            var closedGenericType = typeof(TestService<>).MakeGenericType(typeList[i]);
+            var registerMethod = typeof(Container)
+                .GetMethods()
+                .Where(m => m.Name == "Register" 
+                    && m.IsGenericMethodDefinition 
+                    && m.GetGenericArguments().Length == 1
+                    && m.GetParameters().Length == 1
+                    && m.GetParameters()[0].ParameterType == typeof(ServiceLifetime))
+                .FirstOrDefault();
             var genericRegister = registerMethod!.MakeGenericMethod(closedGenericType);
             genericRegister.Invoke(container, new object[] { ServiceLifetime.Transient });
         }
         
-        // Act & Assert - Should handle large service registration efficiently
+        // Act & Assert - Should handle service registration efficiently
         Assert.That(GetServiceCount(container), Is.EqualTo(serviceCount));
     }
 

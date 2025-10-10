@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SteamDiContainer.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e987c72f87ab694e37caaa798a45e82b396ef47b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+16dac35d005c56ec741c364c167d4fe80f9b8a2f")]
 [assembly: System.Reflection.AssemblyProductAttribute("SteamDiContainer.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SteamDiContainer.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
