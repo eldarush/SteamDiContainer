@@ -5,7 +5,7 @@ namespace SteamDiContainer.Services;
 /// </summary>
 public class ConsoleLogger : ILogger
 {
-    private readonly object _lockObject = new object();
+    private readonly object _lockObject = new();
 
     /// <summary>
     /// Logs a message to the console
@@ -27,9 +27,7 @@ public class ConsoleLogger : ILogger
     {
         lock (_lockObject)
         {
-            Console.ForegroundColor = ConsoleColor.Blue;
             Console.WriteLine($"[INFO] {DateTime.Now:HH:mm:ss} - {message}");
-            Console.ResetColor();
         }
     }
 
@@ -41,9 +39,7 @@ public class ConsoleLogger : ILogger
     {
         lock (_lockObject)
         {
-            Console.ForegroundColor = ConsoleColor.Red;
             Console.WriteLine($"[ERROR] {DateTime.Now:HH:mm:ss} - {message}");
-            Console.ResetColor();
         }
     }
 
@@ -55,9 +51,7 @@ public class ConsoleLogger : ILogger
     {
         lock (_lockObject)
         {
-            Console.ForegroundColor = ConsoleColor.Yellow;
             Console.WriteLine($"[WARN] {DateTime.Now:HH:mm:ss} - {message}");
-            Console.ResetColor();
         }
     }
 }

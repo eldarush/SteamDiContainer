@@ -13,7 +13,7 @@ namespace SteamDiContainer.Tests.Unit;
 public class FileStatsToolTests
 {
     [Test]
-    public void Constructor_WithValidLogger_ShouldCreateInstance()
+    public void Constructor_ValidLogger_CreatesInstance()
     {
         // Arrange
         var logger = new ConsoleLogger();
@@ -22,20 +22,20 @@ public class FileStatsToolTests
         var tool = new FileStatsTool(logger);
         
         // Assert
-        Assert.NotNull(tool);
-        Assert.AreEqual("FileStatsTool", tool.Name);
+        Assert.That(tool, Is.Not.Null);
+        Assert.That(tool.Name, Is.EqualTo("FileStatsTool"));
     }
 
     [Test]
-    public void Constructor_WithNullLogger_ShouldThrowArgumentNullException()
+    public void Constructor_NullLogger_ThrowsArgumentNullException()
     {
         // Act & Assert
         var exception = Assert.Throws<ArgumentNullException>(() => new FileStatsTool(null!));
-        Assert.AreEqual("logger", exception.ParamName);
+        Assert.That(exception.ParamName, Is.EqualTo("logger"));
     }
 
     [Test]
-    public void Name_ShouldReturnCorrectValue()
+    public void Name_GetProperty_ReturnsCorrectValue()
     {
         // Arrange
         var logger = new ConsoleLogger();
@@ -45,11 +45,11 @@ public class FileStatsToolTests
         var name = tool.Name;
         
         // Assert
-        Assert.AreEqual("FileStatsTool", name);
+        Assert.That(name, Is.EqualTo("FileStatsTool"));
     }
 
     [Test]
-    public void Execute_WithValidTestFile_ShouldNotThrowException()
+    public void Execute_ValidTestFile_DoesNotThrowException()
     {
         // Arrange
         var logger = new ConsoleLogger();
@@ -67,7 +67,7 @@ public class FileStatsToolTests
             Console.SetIn(inputReader);
             
             // Act & Assert
-            Assert.DoesNotThrow(() => tool.Execute());
+            Assert.That(() => tool.Execute(), Throws.Nothing);
         }
         finally
         {
@@ -77,23 +77,23 @@ public class FileStatsToolTests
     }
 
     [Test]
-    public void Execute_WithNonexistentFile_ShouldNotThrowException()
+    public void Execute_NonexistentFile_DoesNotThrowException()
     {
         // Arrange
         var logger = new ConsoleLogger();
         var tool = new FileStatsTool(logger);
         
         // Redirect input to provide a nonexistent file path
-        var input = "nonexistent_file.txt\n";
+        const string input = "nonexistent_file.txt\n";
         var inputReader = new StringReader(input);
         Console.SetIn(inputReader);
         
         // Act & Assert
-        Assert.DoesNotThrow(() => tool.Execute());
+        Assert.That(() => tool.Execute(), Throws.Nothing);
     }
 
     [Test]
-    public void Tool_ShouldImplementIToolInterface()
+    public void Tool_Instance_ImplementsIToolInterface()
     {
         // Arrange
         var logger = new ConsoleLogger();
@@ -104,18 +104,18 @@ public class FileStatsToolTests
     }
 
     [Test]
-    public void Tool_ShouldBeResolvableFromContainer()
+    public void Tool_ContainerResolution_ResolvesCorrectly()
     {
         // Arrange
         var container = new Container();
         container.Register<ILogger, ConsoleLogger>(ServiceLifetime.Singleton);
-        container.Register<FileStatsTool>(ServiceLifetime.Transient);
+        container.Register<FileStatsTool>();
         
         // Act
         var tool = container.Resolve<FileStatsTool>();
         
         // Assert
-        Assert.NotNull(tool);
-        Assert.AreEqual("FileStatsTool", tool.Name);
+        Assert.That(tool, Is.Not.Null);
+        Assert.That(tool.Name, Is.EqualTo("FileStatsTool"));
     }
 }

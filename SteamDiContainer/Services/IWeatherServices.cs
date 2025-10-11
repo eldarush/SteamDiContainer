@@ -40,48 +40,21 @@ public interface IHttpClientWrapper
 /// </summary>
 public class WeatherInfo
 {
-    /// <summary>
-    /// City name
-    /// </summary>
     public string City { get; set; } = string.Empty;
-
-    /// <summary>
-    /// Country code
-    /// </summary>
+    
     public string Country { get; set; } = string.Empty;
-
-    /// <summary>
-    /// Temperature in Celsius
-    /// </summary>
+    
     public double Temperature { get; set; }
-
-    /// <summary>
-    /// Weather condition description
-    /// </summary>
+    
     public string Condition { get; set; } = string.Empty;
-
-    /// <summary>
-    /// Humidity percentage
-    /// </summary>
+    
     public int Humidity { get; set; }
-
-    /// <summary>
-    /// Wind speed in km/h
-    /// </summary>
+    
     public double WindSpeed { get; set; }
-
-    /// <summary>
-    /// Atmospheric pressure in hPa
-    /// </summary>
+    
     public double Pressure { get; set; }
-
-    /// <summary>
-    /// Data timestamp
-    /// </summary>
+    
     public DateTime Timestamp { get; set; }
-
-    /// <summary>
-    /// Indicates if this is real data or fallback mock data
-    /// </summary>
+    
     public bool IsRealData { get; set; }
 }

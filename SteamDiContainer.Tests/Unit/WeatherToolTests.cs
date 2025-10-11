@@ -15,7 +15,7 @@ public class WeatherToolTests
     {
         var logger = new ConsoleLogger();
         var httpClient = new HttpClientWrapper(logger);
-        var weatherService = new OpenWeatherMapService(httpClient, logger);
+        var weatherService = new WeatherApiComService(httpClient, logger);
         
         return new WeatherTool(logger, weatherService);
     }
@@ -25,38 +25,38 @@ public class WeatherToolTests
         var container = new Container();
         container.Register<ILogger, ConsoleLogger>(ServiceLifetime.Singleton);
         container.Register<IHttpClientWrapper, HttpClientWrapper>(ServiceLifetime.Singleton);
-        container.Register<IWeatherService, OpenWeatherMapService>(ServiceLifetime.Singleton);
+        container.Register<IWeatherService, WeatherApiComService>(ServiceLifetime.Singleton);
         container.Register<WeatherTool>(ServiceLifetime.Transient);
         return container;
     }
 
     [Test]
-    public void Constructor_WithValidDependencies_ShouldCreateInstance()
+    public void Constructor_ValidDependencies_CreatesInstance()
     {
         // Act
         var tool = CreateWeatherTool();
         
         // Assert
-        Assert.NotNull(tool);
-        Assert.AreEqual("WeatherTool", tool.Name);
+        Assert.That(tool, Is.Not.Null);
+        Assert.That(tool.Name, Is.EqualTo("WeatherTool"));
     }
 
     [Test]
-    public void Constructor_WithNullLogger_ShouldThrowArgumentNullException()
+    public void Constructor_NullLogger_ThrowsArgumentNullException()
     {
         // Arrange
         var logger = new ConsoleLogger();
         var httpClient = new HttpClientWrapper(logger);
-        var weatherService = new OpenWeatherMapService(httpClient, logger);
+        var weatherService = new WeatherApiComService(httpClient, logger);
         
         // Act & Assert
         var exception = Assert.Throws<ArgumentNullException>(() => 
             new WeatherTool(null!, weatherService));
-        Assert.AreEqual("logger", exception.ParamName);
+        Assert.That(exception.ParamName, Is.EqualTo("logger"));
     }
 
     [Test]
-    public void Constructor_WithNullWeatherService_ShouldThrowArgumentNullException()
+    public void Constructor_NullWeatherService_ThrowsArgumentNullException()
     {
         // Arrange
         var logger = new ConsoleLogger();
@@ -64,11 +64,11 @@ public class WeatherToolTests
         // Act & Assert
         var exception = Assert.Throws<ArgumentNullException>(() => 
             new WeatherTool(logger, null!));
-        Assert.AreEqual("weatherService", exception.ParamName);
+        Assert.That(exception.ParamName, Is.EqualTo("weatherService"));
     }
 
     [Test]
-    public void Name_ShouldReturnCorrectValue()
+    public void Name_GetProperty_ReturnsCorrectValue()
     {
         // Arrange
         var tool = CreateWeatherTool();
@@ -77,11 +77,11 @@ public class WeatherToolTests
         var name = tool.Name;
         
         // Assert
-        Assert.AreEqual("WeatherTool", name);
+        Assert.That(name, Is.EqualTo("WeatherTool"));
     }
 
     [Test]
-    public void Execute_WithKnownCity_ShouldNotThrowException()
+    public void Execute_KnownCity_DoesNotThrowException()
     {
         // Arrange
         var tool = CreateWeatherTool();
@@ -92,11 +92,11 @@ public class WeatherToolTests
         Console.SetIn(inputReader);
         
         // Act & Assert
-        Assert.DoesNotThrow(() => tool.Execute());
+        Assert.That(() => tool.Execute(), Throws.Nothing);
     }
 
     [Test]
-    public void Execute_WithUnknownCity_ShouldNotThrowException()
+    public void Execute_UnknownCity_DoesNotThrowException()
     {
         // Arrange
         var tool = CreateWeatherTool();
@@ -107,11 +107,11 @@ public class WeatherToolTests
         Console.SetIn(inputReader);
         
         // Act & Assert
-        Assert.DoesNotThrow(() => tool.Execute());
+        Assert.That(() => tool.Execute(), Throws.Nothing);
     }
 
     [Test]
-    public void Execute_WithExitInput_ShouldNotThrowException()
+    public void Execute_ExitInput_DoesNotThrowException()
     {
         // Arrange
         var tool = CreateWeatherTool();
@@ -122,11 +122,11 @@ public class WeatherToolTests
         Console.SetIn(inputReader);
         
         // Act & Assert
-        Assert.DoesNotThrow(() => tool.Execute());
+        Assert.That(() => tool.Execute(), Throws.Nothing);
     }
 
     [Test]
-    public void Tool_ShouldImplementIToolInterface()
+    public void Tool_Instance_ImplementsIToolInterface()
     {
         // Arrange
         var tool = CreateWeatherTool();
@@ -136,7 +136,7 @@ public class WeatherToolTests
     }
 
     [Test]
-    public void Tool_ShouldBeResolvableFromContainer()
+    public void Tool_ContainerResolution_ResolvesCorrectly()
     {
         // Arrange
         var container = CreateConfiguredContainer();
@@ -145,7 +145,7 @@ public class WeatherToolTests
         var tool = container.Resolve<WeatherTool>();
         
         // Assert
-        Assert.NotNull(tool);
-        Assert.AreEqual("WeatherTool", tool.Name);
+        Assert.That(tool, Is.Not.Null);
+        Assert.That(tool.Name, Is.EqualTo("WeatherTool"));
     }
 }

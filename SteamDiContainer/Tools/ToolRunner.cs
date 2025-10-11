@@ -34,9 +34,7 @@ public class ToolRunner
         var toolTypes = ToolLoader.LoadToolsFromCurrentAssembly();
         
         foreach (var toolType in toolTypes)
-        {
             _availableTools[toolType.Name] = toolType;
-        }
 
         _logger.Log($"Registered {_availableTools.Count} tools from assembly.");
     }
@@ -51,7 +49,7 @@ public class ToolRunner
         Console.WriteLine("=== Steam DI Container Tool System ===");
         Console.WriteLine();
 
-        bool continueRunning = true;
+        var continueRunning = true;
         while (continueRunning)
         {
             try
@@ -72,7 +70,7 @@ public class ToolRunner
                 Console.WriteLine();
                 Console.Write("Do you want to run more tools? (y/n): ");
                 var response = Console.ReadLine()?.Trim().ToLowerInvariant();
-                continueRunning = response == "y" || response == "yes";
+                continueRunning = response is "y" or "yes";
             }
             catch (Exception ex)
             {
@@ -95,10 +93,8 @@ public class ToolRunner
         Console.WriteLine("Available tools:");
         var toolNames = _availableTools.Keys.ToList();
         
-        for (int i = 0; i < toolNames.Count; i++)
-        {
-            Console.WriteLine($"{i + 1}. {toolNames[i]}");
-        }
+        for (var index = 0; index < toolNames.Count; index++)
+            Console.WriteLine($"{index + 1}. {toolNames[index]}");
         
         Console.WriteLine("0. Exit");
         Console.WriteLine();
@@ -114,15 +110,11 @@ public class ToolRunner
         var input = Console.ReadLine()?.Trim();
 
         if (string.IsNullOrEmpty(input))
-        {
-            return new List<string>();
-        }
+            return [];
 
         // Handle exit
         if (input == "0")
-        {
             return null;
-        }
 
         var selectedTools = new List<string>();
         var toolNames = _availableTools.Keys.ToList();
@@ -136,19 +128,13 @@ public class ToolRunner
                 {
                     var toolName = toolNames[toolNumber - 1];
                     if (!selectedTools.Contains(toolName))
-                    {
                         selectedTools.Add(toolName);
-                    }
                 }
                 else
-                {
                     Console.WriteLine($"Invalid tool number: {toolNumber}. Ignoring...");
-                }
             }
             else
-            {
                 Console.WriteLine($"Invalid input: '{selection.Trim()}'. Ignoring...");
-            }
         }
 
         return selectedTools;
@@ -165,9 +151,7 @@ public class ToolRunner
         Console.WriteLine();
 
         foreach (var toolName in selectedToolNames)
-        {
             ExecuteToolInScopeAsync(toolName).GetAwaiter().GetResult();
-        }
     }
 
     /// <summary>
@@ -176,27 +160,25 @@ public class ToolRunner
     /// <param name="toolName">The name of the tool to execute</param>
     private async Task ExecuteToolInScopeAsync(string toolName)
     {
-        using (var scope = _container.CreateScope())
+        using var scope = _container.CreateScope();
+        try
         {
-            try
-            {
-                Console.WriteLine($"--- Executing {toolName} ---");
-                _logger.LogInfo($"[Scoped Context] Creating {toolName}...");
+            Console.WriteLine($"--- Executing {toolName} ---");
+            _logger.LogInfo($"[Scoped Context] Creating {toolName}...");
                 
-                var toolType = _availableTools[toolName];
-                var tool = (ITool)scope.ServiceProvider.Resolve(toolType);
+            var toolType = _availableTools[toolName];
+            var tool = (ITool)scope.ServiceProvider.Resolve(toolType);
                 
-                await Task.Run(() => tool.Execute());
+            await Task.Run(() => tool.Execute());
                 
-                Console.WriteLine($"--- {toolName} completed ---");
-                Console.WriteLine();
-            }
-            catch (Exception ex)
-            {
-                _logger.LogError($"Error executing tool '{toolName}': {ex.Message}");
-                Console.WriteLine($"Error executing {toolName}: {ex.Message}");
-                Console.WriteLine();
-            }
+            Console.WriteLine($"--- {toolName} completed ---");
+            Console.WriteLine();
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError($"Error executing tool '{toolName}': {ex.Message}");
+            Console.WriteLine($"Error executing {toolName}: {ex.Message}");
+            Console.WriteLine();
         }
     }
 
@@ -209,9 +191,7 @@ public class ToolRunner
         var toolInfo = new Dictionary<string, string>();
         
         foreach (var toolName in _availableTools.Keys)
-        {
             toolInfo[toolName] = $"Tool: {toolName} (Lazy-loaded)";
-        }
         
         return toolInfo;
     }
@@ -220,8 +200,5 @@ public class ToolRunner
     /// Gets the number of available tools
     /// </summary>
     /// <returns>Number of available tools</returns>
-    public int GetToolCount()
-    {
-        return _availableTools.Count;
-    }
+    public int GetToolCount() =>_availableTools.Count;
 }

@@ -34,18 +34,18 @@ public class MathToolTests
     }
 
     [Test]
-    public void Constructor_WithValidDependencies_ShouldCreateInstance()
+    public void Constructor_ValidDependencies_CreatesInstance()
     {
         // Act
         var tool = CreateMathTool();
         
         // Assert
-        Assert.NotNull(tool);
-        Assert.AreEqual("MathTool", tool.Name);
+        Assert.That(tool, Is.Not.Null);
+        Assert.That(tool.Name, Is.EqualTo("MathTool"));
     }
 
     [Test]
-    public void Constructor_WithNullLogger_ShouldThrowArgumentNullException()
+    public void Constructor_NullLogger_ThrowsArgumentNullException()
     {
         // Arrange
         var logger = new ConsoleLogger();
@@ -56,11 +56,11 @@ public class MathToolTests
         // Act & Assert
         var exception = Assert.Throws<ArgumentNullException>(() => 
             new MathTool(null!, expressionEvaluator, inputValidator, basicCalculator));
-        Assert.AreEqual("logger", exception.ParamName);
+        Assert.That(exception.ParamName, Is.EqualTo("logger"));
     }
 
     [Test]
-    public void Constructor_WithNullExpressionEvaluator_ShouldThrowArgumentNullException()
+    public void Constructor_NullExpressionEvaluator_ThrowsArgumentNullException()
     {
         // Arrange
         var logger = new ConsoleLogger();
@@ -70,11 +70,11 @@ public class MathToolTests
         // Act & Assert
         var exception = Assert.Throws<ArgumentNullException>(() => 
             new MathTool(logger, null!, inputValidator, basicCalculator));
-        Assert.AreEqual("expressionEvaluator", exception.ParamName);
+        Assert.That(exception.ParamName, Is.EqualTo("expressionEvaluator"));
     }
 
     [Test]
-    public void Name_ShouldReturnCorrectValue()
+    public void Name_GetProperty_ReturnsCorrectValue()
     {
         // Arrange
         var tool = CreateMathTool();
@@ -83,11 +83,11 @@ public class MathToolTests
         var name = tool.Name;
         
         // Assert
-        Assert.AreEqual("MathTool", name);
+        Assert.That(name, Is.EqualTo("MathTool"));
     }
 
     [Test]
-    public void Execute_WithValidInput_ShouldNotThrowException()
+    public void Execute_ValidInput_DoesNotThrowException()
     {
         // Arrange
         var tool = CreateMathTool();
@@ -98,11 +98,11 @@ public class MathToolTests
         Console.SetIn(inputReader);
         
         // Act & Assert
-        Assert.DoesNotThrow(() => tool.Execute());
+        Assert.That(() => tool.Execute(), Throws.Nothing);
     }
 
     [Test]
-    public void Tool_ShouldImplementIToolInterface()
+    public void Tool_Instance_ImplementsIToolInterface()
     {
         // Arrange
         var tool = CreateMathTool();
@@ -112,7 +112,7 @@ public class MathToolTests
     }
 
     [Test]
-    public void Tool_ShouldBeResolvableFromContainer()
+    public void Tool_ContainerResolution_ResolvesCorrectly()
     {
         // Arrange
         var container = CreateConfiguredContainer();
@@ -121,12 +121,12 @@ public class MathToolTests
         var tool = container.Resolve<MathTool>();
         
         // Assert
-        Assert.NotNull(tool);
-        Assert.AreEqual("MathTool", tool.Name);
+        Assert.That(tool, Is.Not.Null);
+        Assert.That(tool.Name, Is.EqualTo("MathTool"));
     }
 
     [Test]
-    public void Tool_ShouldInjectAllDependencies()
+    public void Tool_ContainerResolution_InjectsAllDependencies()
     {
         // Arrange
         var container = CreateConfiguredContainer();
@@ -135,8 +135,8 @@ public class MathToolTests
         var tool = container.Resolve<MathTool>();
         
         // Assert
-        Assert.NotNull(tool);
+        Assert.That(tool, Is.Not.Null);
         // The fact that creation succeeds proves all dependencies were injected correctly
-        Assert.AreEqual("MathTool", tool.Name);
+        Assert.That(tool.Name, Is.EqualTo("MathTool"));
     }
 }

@@ -5,7 +5,7 @@ public class WeatherApiComService : IWeatherService
 {
     private readonly IHttpClientWrapper _httpClient;
     private readonly ILogger _logger;
-    private readonly string _apiKey = "48d166038b59489c807174927252408";
+    private readonly string _apiKey = "48d166038b59489c807174927252408"; // Hopefully this key still works lmao i ain't paying for an api
 
     public WeatherApiComService(IHttpClientWrapper httpClient, ILogger logger)
     {
@@ -59,7 +59,5 @@ public class WeatherApiComService : IWeatherService
     }
 
     public bool IsValidCityName(string cityName)
-    {
-        return !string.IsNullOrWhiteSpace(cityName) && cityName.Trim().Length >= 2;
-    }
+        => !string.IsNullOrWhiteSpace(cityName) && cityName.Trim().Length >= 2;
 }

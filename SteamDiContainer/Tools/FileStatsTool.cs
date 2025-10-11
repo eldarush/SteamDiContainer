@@ -35,7 +35,11 @@ public class FileStatsTool : ITool
         {
             // Get file path from user
             Console.Write("Enter file path: ");
-            string? filePath = Console.ReadLine()?.Trim();
+            var filePath = Console.ReadLine()?.Trim();
+            filePath = filePath?.Trim('"', '\'');
+            // Normalize to absolute path
+            if (!string.IsNullOrEmpty(filePath))
+                filePath = Path.GetFullPath(filePath);
 
             if (string.IsNullOrEmpty(filePath))
             {
@@ -59,9 +63,7 @@ public class FileStatsTool : ITool
 
             // Display results
             Console.WriteLine();
-            Console.ForegroundColor = ConsoleColor.Cyan;
             Console.WriteLine("=== FILE STATISTICS ===");
-            Console.ResetColor();
             
             Console.WriteLine($"File: {Path.GetFileName(filePath)}");
             Console.WriteLine($"Full Path: {filePath}");
@@ -131,7 +133,7 @@ public class FileStatsTool : ITool
         stats.CharacterCountNoSpaces = content.Count(c => !char.IsWhiteSpace(c));
 
         // Count words
-        var words = content.Split(new char[] { ' ', '\t', '\n', '\r', '.', ',', ';', ':', '!', '?' }, 
+        var words = content.Split([' ', '\t', '\n', '\r', '.', ',', ';', ':', '!', '?'], 
                                  StringSplitOptions.RemoveEmptyEntries);
         stats.WordCount = words.Length;
 
@@ -144,10 +146,7 @@ public class FileStatsTool : ITool
 
         return stats;
     }
-
-    /// <summary>
-    /// Represents file statistics
-    /// </summary>
+    
     private class FileStatistics
     {
         public long FileSize { get; set; }

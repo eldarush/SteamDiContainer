@@ -13,7 +13,7 @@ namespace SteamDiContainer.Tests.Unit;
 public class HelloWorldToolTests
 {
     [Test]
-    public void Constructor_WithValidLogger_ShouldCreateInstance()
+    public void Constructor_ValidLogger_CreatesInstance()
     {
         // Arrange
         var logger = new ConsoleLogger();
@@ -22,20 +22,20 @@ public class HelloWorldToolTests
         var tool = new HelloWorldTool(logger);
         
         // Assert
-        Assert.NotNull(tool);
-        Assert.AreEqual("HelloWorldTool", tool.Name);
+        Assert.That(tool, Is.Not.Null);
+        Assert.That(tool.Name, Is.EqualTo("HelloWorldTool"));
     }
 
     [Test]
-    public void Constructor_WithNullLogger_ShouldThrowArgumentNullException()
+    public void Constructor_NullLogger_ThrowsArgumentNullException()
     {
         // Act & Assert
         var exception = Assert.Throws<ArgumentNullException>(() => new HelloWorldTool(null!));
-        Assert.AreEqual("logger", exception.ParamName);
+        Assert.That(exception.ParamName, Is.EqualTo("logger"));
     }
 
     [Test]
-    public void Name_ShouldReturnCorrectValue()
+    public void Name_GetProperty_ReturnsCorrectValue()
     {
         // Arrange
         var logger = new ConsoleLogger();
@@ -45,22 +45,22 @@ public class HelloWorldToolTests
         var name = tool.Name;
         
         // Assert
-        Assert.AreEqual("HelloWorldTool", name);
+        Assert.That(name, Is.EqualTo("HelloWorldTool"));
     }
 
     [Test]
-    public void Execute_ShouldNotThrowException()
+    public void Execute_ValidInput_DoesNotThrowException()
     {
         // Arrange
         var logger = new ConsoleLogger();
         var tool = new HelloWorldTool(logger);
         
         // Act & Assert
-        Assert.DoesNotThrow(() => tool.Execute());
+        Assert.That(() => tool.Execute(), Throws.Nothing);
     }
 
     [Test]
-    public void Tool_ShouldImplementIToolInterface()
+    public void Tool_Instance_ImplementsIToolInterface()
     {
         // Arrange
         var logger = new ConsoleLogger();
@@ -71,7 +71,7 @@ public class HelloWorldToolTests
     }
 
     [Test]
-    public void Tool_ShouldBeResolvableFromContainer()
+    public void Tool_ContainerResolution_ResolvesCorrectly()
     {
         // Arrange
         var container = new Container();
@@ -82,7 +82,7 @@ public class HelloWorldToolTests
         var tool = container.Resolve<HelloWorldTool>();
         
         // Assert
-        Assert.NotNull(tool);
-        Assert.AreEqual("HelloWorldTool", tool.Name);
+        Assert.That(tool, Is.Not.Null);
+        Assert.That(tool.Name, Is.EqualTo("HelloWorldTool"));
     }
 }
