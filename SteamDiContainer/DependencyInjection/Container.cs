@@ -46,9 +46,8 @@ public class Container : IContainer
     /// Resolves a service asynchronously from the container
     /// </summary>
     public Task<T> ResolveAsync<T>() where T : class
-    {
-        return Task.FromResult(Resolve<T>());
-    }
+        => Task.FromResult(Resolve<T>());
+
 
     /// <summary>
     /// Registers a service with the container
@@ -250,14 +249,14 @@ public class Container : IContainer
     /// <summary>
     /// Creates a factory function for Lazy<T>
     /// </summary>
-    private Func<T> CreateLazyFactory<T>() where T : class 
+    private Func<T> CreateLazyFactory<T>() where T : class
         => Resolve<T>;
 
     /// <summary>
     /// Checks if a service is registered
     /// </summary>
     public bool IsRegistered<T>() where T : class
-        =>IsRegistered(typeof(T));
+        => IsRegistered(typeof(T));
 
     /// <summary>
     /// Checks if a service is registered by type
