@@ -60,7 +60,7 @@ public class Container : IContainer
         if (typeof(TInterface) == null) throw new ArgumentNullException(nameof(TInterface));
         if (typeof(TImplementation) == null) throw new ArgumentNullException(nameof(TImplementation));
         var serviceDescriptor = new ServiceDescriptor(typeof(TInterface), typeof(TImplementation), lifetime);
-        _services.AddOrUpdate(typeof(TInterface), serviceDescriptor, (key, existing) => serviceDescriptor);
+        _services.AddOrUpdate(typeof(TInterface), serviceDescriptor, (_, _) => serviceDescriptor);
         return this;
     }
 
@@ -70,9 +70,9 @@ public class Container : IContainer
     public IContainer Register<TInterface>(Func<IContainer, TInterface> factory, ServiceLifetime lifetime = ServiceLifetime.Transient)
         where TInterface : class
     {
-        if (factory == null) throw new ArgumentNullException(nameof(factory));
-        var serviceDescriptor = new ServiceDescriptor(typeof(TInterface), container => factory(container), lifetime);
-        _services.AddOrUpdate(typeof(TInterface), serviceDescriptor, (key, existing) => serviceDescriptor);
+        ArgumentNullException.ThrowIfNull(factory);
+        var serviceDescriptor = new ServiceDescriptor(typeof(TInterface), factory, lifetime);
+        _services.AddOrUpdate(typeof(TInterface), serviceDescriptor, (_, _) => serviceDescriptor);
         return this;
     }
 
@@ -84,7 +84,7 @@ public class Container : IContainer
     {
         if (typeof(TImplementation) == null) throw new ArgumentNullException(nameof(TImplementation));
         var serviceDescriptor = new ServiceDescriptor(typeof(TImplementation), typeof(TImplementation), lifetime);
-        _services.AddOrUpdate(typeof(TImplementation), serviceDescriptor, (key, existing) => serviceDescriptor);
+        _services.AddOrUpdate(typeof(TImplementation), serviceDescriptor, (_, _) => serviceDescriptor);
         return this;
     }
 
@@ -92,23 +92,18 @@ public class Container : IContainer
     /// Resolves a service from the container
     /// </summary>
     public T Resolve<T>() where T : class
-    {
-        return (T)Resolve(typeof(T));
-    }
+        => (T)Resolve(typeof(T));
+
 
     /// <summary>
     /// Resolves a service from the container by type
     /// </summary>
     public object Resolve(Type type)
     {
-        if (type == null)
-            throw new ArgumentNullException(nameof(type));
+        ArgumentNullException.ThrowIfNull(type);
         // Handle Lazy<T> types
         if (type.IsGenericType && type.GetGenericTypeDefinition() == typeof(Lazy<>))
-        {
             return CreateLazy(type);
-        }
-
         return ResolveInternal(type);
     }
 
@@ -132,15 +127,11 @@ public class Container : IContainer
         {
             // Try to find registered service
             if (_services.TryGetValue(type, out var serviceDescriptor))
-            {
                 return CreateInstance(serviceDescriptor);
-            }
 
             // If not registered, try to create concrete type
-            if (!type.IsInterface && !type.IsAbstract)
-            {
+            if (type is { IsInterface: false, IsAbstract: false })
                 return CreateInstance(type);
-            }
 
             throw new ServiceResolutionException($"Service of type '{type.Name}' is not registered and cannot be resolved.");
         }
@@ -156,41 +147,36 @@ public class Container : IContainer
     /// </summary>
     private object CreateInstance(ServiceDescriptor serviceDescriptor)
     {
-        // Handle singleton lifetime
-        if (serviceDescriptor.Lifetime == ServiceLifetime.Singleton)
+        switch (serviceDescriptor.Lifetime)
         {
-            if (serviceDescriptor.SingletonInstance != null)
-            {
+            // Handle singleton lifetime
+            case ServiceLifetime.Singleton when serviceDescriptor.SingletonInstance != null:
                 return serviceDescriptor.SingletonInstance;
-            }
-
-            lock (serviceDescriptor)
+            case ServiceLifetime.Singleton:
             {
-                if (serviceDescriptor.SingletonInstance != null)
+                lock (serviceDescriptor)
                 {
-                    return serviceDescriptor.SingletonInstance;
+                    if (serviceDescriptor.SingletonInstance != null)
+                        return serviceDescriptor.SingletonInstance;
+
+                    var instance = CreateInstanceInternal(serviceDescriptor);
+                    serviceDescriptor.SingletonInstance = instance;
+                    return instance;
                 }
-
-                var instance = CreateInstanceInternal(serviceDescriptor);
-                serviceDescriptor.SingletonInstance = instance;
-                return instance;
             }
-        }
-
-        // Handle scoped lifetime
-        if (serviceDescriptor.Lifetime == ServiceLifetime.Scoped)
-        {
-            var currentScope = _currentScope.Value;
-            if (currentScope == null)
+            // Handle scoped lifetime
+            case ServiceLifetime.Scoped:
             {
-                throw new InvalidOperationException($"Cannot resolve scoped service '{serviceDescriptor.ServiceType.Name}' outside of a scope.");
+                var currentScope = _currentScope.Value;
+                if (currentScope == null)
+                    throw new InvalidOperationException($"Cannot resolve scoped service '{serviceDescriptor.ServiceType.Name}' outside of a scope.");
+
+                return currentScope.ScopedInstances.GetOrAdd(serviceDescriptor.ServiceType, _ => CreateInstanceInternal(serviceDescriptor));
             }
-
-            return currentScope.ScopedInstances.GetOrAdd(serviceDescriptor.ServiceType, _ => CreateInstanceInternal(serviceDescriptor));
+            default:
+                // Handle transient lifetime
+                return CreateInstanceInternal(serviceDescriptor);
         }
-
-        // Handle transient lifetime
-        return CreateInstanceInternal(serviceDescriptor);
     }
 
     /// <summary>
@@ -200,15 +186,12 @@ public class Container : IContainer
     {
         // Use factory if provided
         if (serviceDescriptor.Factory != null)
-        {
             return serviceDescriptor.Factory(this);
-        }
+
 
         // Create instance using reflection
         if (serviceDescriptor.ImplementationType != null)
-        {
             return CreateInstance(serviceDescriptor.ImplementationType);
-        }
 
         throw new ServiceResolutionException($"Cannot create instance for service '{serviceDescriptor.ServiceType.Name}'. No implementation type or factory provided.");
     }
@@ -219,27 +202,22 @@ public class Container : IContainer
     private object CreateInstance(Type type)
     {
         var constructors = type.GetConstructors();
-        
         if (constructors.Length == 0)
-        {
             throw new ServiceResolutionException($"No public constructors found for type '{type.Name}'.");
-        }
 
         // Find the constructor with the most parameters (greedy constructor selection)
         var constructor = constructors.OrderByDescending(c => c.GetParameters().Length).First();
         var parameters = constructor.GetParameters();
 
         if (parameters.Length == 0)
-        {
             return Activator.CreateInstance(type)!;
-        }
 
         // Resolve constructor parameters
         var parameterInstances = new object[parameters.Length];
-        for (int i = 0; i < parameters.Length; i++)
+        for (var index = 0; index < parameters.Length; index++)
         {
-            var parameterType = parameters[i].ParameterType;
-            parameterInstances[i] = ResolveInternal(parameterType);
+            var parameterType = parameters[index].ParameterType;
+            parameterInstances[index] = ResolveInternal(parameterType);
         }
 
         return constructor.Invoke(parameterInstances);
@@ -251,60 +229,39 @@ public class Container : IContainer
     private object CreateLazy(Type lazyType)
     {
         var innerType = lazyType.GetGenericArguments()[0];
-        var lazyConstructor = lazyType.GetConstructor(new[] { typeof(Func<>).MakeGenericType(innerType) });
-        
-        if (lazyConstructor == null)
+        var lazyConstructor = lazyType.GetConstructor(new[]
         {
+            typeof(Func<>).MakeGenericType(innerType)
+        });
+
+        if (lazyConstructor == null)
             throw new ServiceResolutionException($"Cannot create Lazy<{innerType.Name}> - constructor not found.");
-        }
 
         // Create factory delegate
         var factoryMethod = typeof(Container).GetMethod(nameof(CreateLazyFactory), BindingFlags.NonPublic | BindingFlags.Instance)!
             .MakeGenericMethod(innerType);
         var factory = factoryMethod.Invoke(this, null);
 
-        return lazyConstructor.Invoke(new[] { factory });
+        return lazyConstructor.Invoke([
+            factory
+        ]);
     }
 
     /// <summary>
     /// Creates a factory function for Lazy<T>
     /// </summary>
-    private Func<T> CreateLazyFactory<T>() where T : class
-    {
-        return () => Resolve<T>();
-    }
+    private Func<T> CreateLazyFactory<T>() where T : class 
+        => Resolve<T>;
 
     /// <summary>
     /// Checks if a service is registered
     /// </summary>
     public bool IsRegistered<T>() where T : class
-    {
-        return IsRegistered(typeof(T));
-    }
+        =>IsRegistered(typeof(T));
 
     /// <summary>
     /// Checks if a service is registered by type
     /// </summary>
     public bool IsRegistered(Type type)
-    {
-        return _services.ContainsKey(type);
-    }
-
-    /// <summary>
-    /// Disposes the container and cleans up resources
-    /// </summary>
-    public void Dispose()
-    {
-        // Dispose singleton instances that implement IDisposable
-        foreach (var serviceDescriptor in _services.Values)
-        {
-            if (serviceDescriptor.SingletonInstance is IDisposable disposable)
-            {
-                disposable.Dispose();
-            }
-        }
-
-        _services.Clear();
-        _resolutionStack.Dispose();
-    }
+        => _services.ContainsKey(type);
 }

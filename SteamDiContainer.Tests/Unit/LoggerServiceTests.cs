@@ -11,7 +11,7 @@ namespace SteamDiContainer.Tests.Unit;
 public class LoggerServiceTests
 {
     [Test]
-    public void ConsoleLogger_ShouldImplementILogger()
+    public void ConsoleLogger_Instance_ImplementsILogger()
     {
         // Arrange & Act
         var logger = new ConsoleLogger();
@@ -21,20 +21,20 @@ public class LoggerServiceTests
     }
 
     [Test]
-    public void ConsoleLogger_LogMethods_ShouldNotThrowExceptions()
+    public void ConsoleLogger_LogMethods_DoNotThrowExceptions()
     {
         // Arrange
         var logger = new ConsoleLogger();
         
         // Act & Assert
-        Assert.DoesNotThrow(() => logger.Log("Test log message"));
-        Assert.DoesNotThrow(() => logger.LogInfo("Test info message"));
-        Assert.DoesNotThrow(() => logger.LogError("Test error message"));
-        Assert.DoesNotThrow(() => logger.LogWarning("Test warning message"));
+        Assert.That(() => logger.Log("Test log message"), Throws.Nothing);
+        Assert.That(() => logger.LogInfo("Test info message"), Throws.Nothing);
+        Assert.That(() => logger.LogError("Test error message"), Throws.Nothing);
+        Assert.That(() => logger.LogWarning("Test warning message"), Throws.Nothing);
     }
 
     [Test]
-    public void ConsoleLogger_ShouldBeResolvableFromContainer()
+    public void ConsoleLogger_ContainerResolution_ResolvesCorrectly()
     {
         // Arrange
         var container = new Container();
@@ -44,12 +44,12 @@ public class LoggerServiceTests
         var logger = container.Resolve<ILogger>();
         
         // Assert
-        Assert.NotNull(logger);
-        Assert.IsInstanceOf<ConsoleLogger>(logger);
+        Assert.That(logger, Is.Not.Null);
+        Assert.That(logger, Is.InstanceOf<ConsoleLogger>());
     }
 
     [Test]
-    public void ConsoleLogger_Singleton_ShouldReturnSameInstance()
+    public void ConsoleLogger_SingletonLifetime_ReturnsSameInstance()
     {
         // Arrange
         var container = new Container();
@@ -64,7 +64,7 @@ public class LoggerServiceTests
     }
 
     [Test]
-    public void ConsoleLogger_Transient_ShouldReturnDifferentInstances()
+    public void ConsoleLogger_TransientLifetime_ReturnsDifferentInstances()
     {
         // Arrange
         var container = new Container();

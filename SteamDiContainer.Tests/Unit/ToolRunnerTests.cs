@@ -12,7 +12,7 @@ namespace SteamDiContainer.Tests.Unit;
 public class ToolRunnerTests
 {
     [Test]
-    public void Constructor_WithValidContainerAndLogger_ShouldCreateInstance()
+    public void Constructor_ValidContainerAndLogger_CreatesInstance()
     {
         // Arrange
         var container = new Container();
@@ -24,33 +24,33 @@ public class ToolRunnerTests
         var toolRunner = new ToolRunner(container, logger);
         
         // Assert
-        Assert.NotNull(toolRunner);
+        Assert.That(toolRunner, Is.Not.Null);
     }
 
     [Test]
-    public void Constructor_WithNullContainer_ShouldThrowArgumentNullException()
+    public void Constructor_NullContainer_ThrowsArgumentNullException()
     {
         // Arrange
         var logger = new ConsoleLogger();
         
         // Act & Assert
         var exception = Assert.Throws<ArgumentNullException>(() => new ToolRunner(null!, logger));
-        Assert.AreEqual("container", exception.ParamName);
+        Assert.That(exception.ParamName, Is.EqualTo("container"));
     }
 
     [Test]
-    public void Constructor_WithNullLogger_ShouldThrowArgumentNullException()
+    public void Constructor_NullLogger_ThrowsArgumentNullException()
     {
         // Arrange
         var container = new Container();
         
         // Act & Assert
         var exception = Assert.Throws<ArgumentNullException>(() => new ToolRunner(container, null!));
-        Assert.AreEqual("logger", exception.ParamName);
+        Assert.That(exception.ParamName, Is.EqualTo("logger"));
     }
 
     [Test]
-    public void GetToolCount_ShouldReturnCorrectNumberOfTools()
+    public void GetToolCount_ValidContainer_ReturnsCorrectCount()
     {
         // Arrange
         var container = new Container();
@@ -63,11 +63,11 @@ public class ToolRunnerTests
         var toolCount = toolRunner.GetToolCount();
         
         // Assert
-        Assert.AreEqual(4, toolCount);
+        Assert.That(toolCount, Is.EqualTo(4));
     }
 
     [Test]
-    public void GetToolInformation_ShouldReturnCorrectToolNames()
+    public void GetToolInformation_ValidContainer_ReturnsCorrectToolNames()
     {
         // Arrange
         var container = new Container();
@@ -80,16 +80,16 @@ public class ToolRunnerTests
         var toolInfo = toolRunner.GetToolInformation();
         
         // Assert
-        Assert.NotNull(toolInfo);
-        Assert.AreEqual(4, toolInfo.Count);
-        CollectionAssert.Contains(toolInfo.Keys.ToList(), "HelloWorldTool");
-        CollectionAssert.Contains(toolInfo.Keys.ToList(), "MathTool");
-        CollectionAssert.Contains(toolInfo.Keys.ToList(), "FileStatsTool");
-        CollectionAssert.Contains(toolInfo.Keys.ToList(), "WeatherTool");
+        Assert.That(toolInfo, Is.Not.Null);
+        Assert.That(toolInfo.Count, Is.EqualTo(4));
+        Assert.That(toolInfo.Keys, Does.Contain("HelloWorldTool"));
+        Assert.That(toolInfo.Keys, Does.Contain("MathTool"));
+        Assert.That(toolInfo.Keys, Does.Contain("FileStatsTool"));
+        Assert.That(toolInfo.Keys, Does.Contain("WeatherTool"));
     }
 
     [Test]
-    public void ToolRunner_ShouldUseProvidedLogger()
+    public void ToolRunner_ValidLogger_UsesProvidedLogger()
     {
         // Arrange
         var container = new Container();
@@ -101,7 +101,7 @@ public class ToolRunnerTests
         var toolRunner = new ToolRunner(container, logger);
         
         // Assert
-        Assert.NotNull(toolRunner);
+        Assert.That(toolRunner, Is.Not.Null);
         // The logger should be used internally (constructor succeeds proves this)
     }
 

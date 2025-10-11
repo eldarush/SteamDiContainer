@@ -8,7 +8,7 @@ namespace SteamDiContainer.Tests.Unit;
 public class ScopedServicesTests
 {
     [Test]
-    public void Scoped_Service_Should_Be_Same_Within_Scope()
+    public void Resolve_ScopedServiceWithinScope_ReturnsSameInstance()
     {
         // Arrange
         var container = new Container();
@@ -24,7 +24,7 @@ public class ScopedServicesTests
     }
 
     [Test]
-    public void Scoped_Service_Should_Be_Different_Between_Scopes()
+    public void Resolve_ScopedServiceBetweenScopes_ReturnsDifferentInstances()
     {
         // Arrange
         var container = new Container();
@@ -48,7 +48,7 @@ public class ScopedServicesTests
     }
 
     [Test]
-    public void Scoped_Service_Without_Scope_Should_Throw()
+    public void Resolve_ScopedServiceWithoutScope_ThrowsException()
     {
         // Arrange
         var container = new Container();
@@ -59,7 +59,7 @@ public class ScopedServicesTests
     }
 
     [Test]
-    public async Task Async_Resolve_Should_Work()
+    public async Task ResolveAsync_ValidService_ReturnsCorrectInstance()
     {
         // Arrange
         var container = new Container();
@@ -74,7 +74,7 @@ public class ScopedServicesTests
     }
 
     [Test]
-    public void Scope_Should_Dispose_Scoped_Services()
+    public void CreateScope_DisposableService_DisposesOnScopeEnd()
     {
         // Arrange
         var container = new Container();
@@ -92,7 +92,7 @@ public class ScopedServicesTests
     }
 
     [Test]
-    public void Scoped_Service_After_Scope_Disposal_Should_Throw()
+    public void Resolve_ScopedServiceAfterScopeDisposal_ThrowsException()
     {
         // Arrange
         var container = new Container();
@@ -110,7 +110,7 @@ public class ScopedServicesTests
     }
 
     [Test]
-    public void Nested_Scopes_Should_Work_Correctly()
+    public void CreateScope_NestedScopes_WorkCorrectly()
     {
         // Arrange
         var container = new Container();

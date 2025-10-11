@@ -61,19 +61,6 @@ public class ServiceDescriptor
     }
 
     /// <summary>
-    /// Creates a transient service descriptor
-    /// </summary>
-    /// <typeparam name="TService">The service type</typeparam>
-    /// <typeparam name="TImplementation">The implementation type</typeparam>
-    /// <returns>A new service descriptor</returns>
-    public static ServiceDescriptor Transient<TService, TImplementation>()
-        where TImplementation : class, TService
-        where TService : class
-    {
-        return new ServiceDescriptor(typeof(TService), typeof(TImplementation), ServiceLifetime.Transient);
-    }
-
-    /// <summary>
     /// Creates a singleton service descriptor
     /// </summary>
     /// <typeparam name="TService">The service type</typeparam>
@@ -95,7 +82,7 @@ public class ServiceDescriptor
     public static ServiceDescriptor Transient<TService>(Func<IContainer, TService> factory)
         where TService : class
     {
-        return new ServiceDescriptor(typeof(TService), container => factory(container), ServiceLifetime.Transient);
+        return new ServiceDescriptor(typeof(TService), factory, ServiceLifetime.Transient);
     }
 
     /// <summary>
@@ -107,7 +94,7 @@ public class ServiceDescriptor
     public static ServiceDescriptor Singleton<TService>(Func<IContainer, TService> factory)
         where TService : class
     {
-        return new ServiceDescriptor(typeof(TService), container => factory(container), ServiceLifetime.Singleton);
+        return new ServiceDescriptor(typeof(TService), factory, ServiceLifetime.Singleton);
     }
 
     /// <summary>
@@ -132,6 +119,6 @@ public class ServiceDescriptor
     public static ServiceDescriptor Scoped<TService>(Func<IContainer, TService> factory)
         where TService : class
     {
-        return new ServiceDescriptor(typeof(TService), container => factory(container), ServiceLifetime.Scoped);
+        return new ServiceDescriptor(typeof(TService), factory, ServiceLifetime.Scoped);
     }
 }

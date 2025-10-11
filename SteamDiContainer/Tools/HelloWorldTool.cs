@@ -32,9 +32,7 @@ public class HelloWorldTool : ITool
         _logger.Log("Executing HelloWorld tool...");
         
         Console.WriteLine();
-        Console.ForegroundColor = ConsoleColor.Green;
         Console.WriteLine("Hello, World!");
-        Console.ResetColor();
         Console.WriteLine();
         
         _logger.Log("HelloWorld tool execution completed.");

@@ -9,7 +9,7 @@ namespace SteamDiContainer.Services;
 public class InputValidator : IInputValidator
 {
     private readonly ILogger _logger;
-    private static readonly string[] ValidOperations = { "+", "-", "*", "/", "^", "%", "sqrt", "sin", "cos", "tan", "log" };
+    private static readonly string[] ValidOperations = ["+", "-", "*", "/", "^", "%", "sqrt", "sin", "cos", "tan", "log"];
 
     /// <summary>
     /// Initializes a new instance of InputValidator

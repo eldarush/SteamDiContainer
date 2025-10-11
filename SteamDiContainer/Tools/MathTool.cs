@@ -48,7 +48,7 @@ public class MathTool : ITool
         {
             DisplayWelcomeMessage();
             
-            bool continueCalculating = true;
+            var continueCalculating = true;
             while (continueCalculating)
             {
                 var mode = GetCalculationMode();
@@ -64,6 +64,9 @@ public class MathTool : ITool
                     case CalculationMode.Exit:
                         continueCalculating = false;
                         break;
+                    default:
+                        // Should never reach here (i hope)
+                        throw new ArgumentOutOfRangeException();
                 }
 
                 if (continueCalculating)
@@ -88,9 +91,7 @@ public class MathTool : ITool
     private static void DisplayWelcomeMessage()
     {
         Console.WriteLine();
-        Console.ForegroundColor = ConsoleColor.Cyan;
         Console.WriteLine("=== Enhanced Mathematical Calculator ===");
-        Console.ResetColor();
         Console.WriteLine("Features:");
         Console.WriteLine("1. Expression Mode - Evaluate complex mathematical expressions");
         Console.WriteLine("2. Basic Mode - Simple two-number operations");
@@ -104,7 +105,7 @@ public class MathTool : ITool
     /// Gets the calculation mode from user
     /// Follows Single Responsibility Principle
     /// </summary>
-    private CalculationMode GetCalculationMode()
+    private static CalculationMode GetCalculationMode()
     {
         while (true)
         {
@@ -252,9 +253,7 @@ public class MathTool : ITool
     private static void DisplayResult(string calculation, double result)
     {
         Console.WriteLine();
-        Console.ForegroundColor = ConsoleColor.Green;
-        Console.WriteLine($"Result: {calculation} = {result:G15}"); // G15 for high precision
-        Console.ResetColor();
+        Console.WriteLine($"Result: {calculation} = {result:G15}");
         Console.WriteLine();
     }
 
@@ -265,7 +264,7 @@ public class MathTool : ITool
     {
         Console.Write("Perform another calculation? (y/n): ");
         var response = Console.ReadLine()?.Trim().ToLowerInvariant();
-        return response == "y" || response == "yes";
+        return response is "y" or "yes";
     }
 
     /// <summary>

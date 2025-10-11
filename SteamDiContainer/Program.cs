@@ -13,8 +13,7 @@ public class Program
     /// <summary>
     /// Main entry point of the application
     /// </summary>
-    /// <param name="args">Command line arguments</param>
-    public static void Main(string[] args)
+    public static void Main()
     {
         Console.WriteLine("Steam DI Container & Modular Tool System");
         Console.WriteLine("=======================================");
@@ -39,9 +38,7 @@ public class Program
         }
         catch (Exception ex)
         {
-            Console.ForegroundColor = ConsoleColor.Red;
             Console.WriteLine($"Fatal error: {ex.Message}");
-            Console.ResetColor();
             
             if (ex.InnerException != null)
             {
@@ -74,13 +71,10 @@ public class Program
         container.Register<IWeatherService, WeatherApiComService>(ServiceLifetime.Singleton);
 
         // Register all tools as transient (new instance each time)
-        container.Register<HelloWorldTool>(ServiceLifetime.Transient);
-        container.Register<MathTool>(ServiceLifetime.Transient);
-        container.Register<FileStatsTool>(ServiceLifetime.Transient);
-        container.Register<WeatherTool>(ServiceLifetime.Transient);
-
-        // You can also register services using factory functions
-        // container.Register<ILogger>(c => new ConsoleLogger(), ServiceLifetime.Singleton);
+        container.Register<HelloWorldTool>();
+        container.Register<MathTool>();
+        container.Register<FileStatsTool>();
+        container.Register<WeatherTool>();
 
         return container;
     }
@@ -111,14 +105,15 @@ public class Program
         // Demonstrate constructor injection
         Console.WriteLine("3. Constructor Injection:");
         var mathTool = container.Resolve<MathTool>();
-        Console.WriteLine($"   MathTool created successfully with injected dependencies");
+        Console.WriteLine("   MathTool created successfully with injected dependencies");
+        Console.WriteLine($"   MathTool name: {mathTool.Name}");
         Console.WriteLine();
 
         // Demonstrate Lazy<T> support
         Console.WriteLine("4. Lazy<T> Support:");
         var lazyLogger = container.Resolve<Lazy<ILogger>>();
         Console.WriteLine($"   Lazy<ILogger> created: {lazyLogger != null}");
-        Console.WriteLine($"   Lazy value accessed: {lazyLogger.Value != null}");
+        Console.WriteLine($"   Lazy value accessed: {lazyLogger?.Value != null}");
         Console.WriteLine();
 
         // Demonstrate service registration check
@@ -134,15 +129,50 @@ public class Program
         {
             // Register circular dependencies for demonstration
             var circularContainer = new Container();
-            circularContainer.Register<ICircularA, CircularA>(ServiceLifetime.Transient);
-            circularContainer.Register<ICircularB, CircularB>(ServiceLifetime.Transient);
+            circularContainer.Register<ICircularA, CircularA>();
+            circularContainer.Register<ICircularB, CircularB>();
             
             circularContainer.Resolve<ICircularA>();
-            Console.WriteLine("   ERROR: Circular dependency should have been detected!");
+            Console.WriteLine("ERROR: Circular dependency should have been detected!");
         }
         catch (CircularDependencyException ex)
         {
-            Console.WriteLine($"   ✓ Circular dependency detected: {ex.Message}");
+            Console.WriteLine($"Circular dependency detected: {ex.Message}");
+        }
+        Console.WriteLine();
+
+        // Demonstrate scoped services
+        Console.WriteLine("7. Scoped Services Demonstration:");
+        try
+        {
+            // Register a scoped service
+            container.Register<IScopedService, ScopedService>(ServiceLifetime.Scoped);
+            
+            // Try to resolve outside scope - should throw
+            try
+            {
+                container.Resolve<IScopedService>();
+                Console.WriteLine("ERROR: Should have thrown exception for scoped service outside scope!");
+            }
+            catch (InvalidOperationException)
+            {
+                Console.WriteLine("   ✓ Correctly throws exception when resolving scoped service outside scope");
+            }
+            
+            // Resolve within scope
+            using var scope = container.CreateScope();
+            var scoped1 = scope.ServiceProvider.Resolve<IScopedService>();
+            var scoped2 = scope.ServiceProvider.Resolve<IScopedService>();
+            Console.WriteLine($"   Same instance within scope: {ReferenceEquals(scoped1, scoped2)}");
+                
+            // Create another scope
+            using var scope2 = container.CreateScope();
+            var scoped3 = scope2.ServiceProvider.Resolve<IScopedService>();
+            Console.WriteLine($"   Different instance in different scope: {!ReferenceEquals(scoped1, scoped3)}");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"   Error in scoped services demo: {ex.Message}");
         }
         Console.WriteLine();
 
@@ -168,4 +198,8 @@ public class Program
     {
         public CircularB(ICircularA a) { }
     }
+    
+    private interface IScopedService;
+    
+    private class ScopedService : IScopedService;
 }
