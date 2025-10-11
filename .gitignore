@@ -1,6 +1,8 @@
 # .NET build artifacts
 bin/
 obj/
+.bin/
+.obj/
 
 # Rider project files
 *.DotSettings.user
