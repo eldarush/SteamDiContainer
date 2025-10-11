@@ -28,9 +28,7 @@ public class NCalcExpressionEvaluator : IMathExpressionEvaluator
     public double Evaluate(string expression)
     {
         if (string.IsNullOrWhiteSpace(expression))
-        {
             throw new ArgumentException("Expression cannot be null or empty", nameof(expression));
-        }
 
         try
         {
@@ -60,9 +58,7 @@ public class NCalcExpressionEvaluator : IMathExpressionEvaluator
     public bool IsValidExpression(string expression)
     {
         if (string.IsNullOrWhiteSpace(expression))
-        {
             return false;
-        }
 
         try
         {

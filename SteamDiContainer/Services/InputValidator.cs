@@ -30,9 +30,7 @@ public class InputValidator : IInputValidator
     public double ValidateAndNormalizeNumber(string input)
     {
         if (string.IsNullOrWhiteSpace(input))
-        {
             throw new ArgumentException("Input cannot be null or empty", nameof(input));
-        }
 
         var trimmedInput = input.Trim();
         
@@ -78,9 +76,7 @@ public class InputValidator : IInputValidator
     public bool IsValidOperation(string operation)
     {
         if (string.IsNullOrWhiteSpace(operation))
-        {
             return false;
-        }
 
         var normalizedOperation = operation.Trim().ToLowerInvariant();
         return ValidOperations.Contains(normalizedOperation);
